@@ -83,8 +83,7 @@ DTSTAMP:20260101T000000Z
 UID:us-ABAT-2026Q4-earnings@earnings-cal
 DESCRIPTION:Fiscal Period: Q4 2026\nStatus: Estimated\nTiming: approx. bef
  ore 15:30 CET (Europe/Ljubljana) — approx.\, typical pre-market release 
- (before 09:30 EST America/New_York\; not a confirmed exact time)\nDate cha
- nged from 2026-11-13 on 2026-11-14
+ (before 09:30 EST America/New_York\; not a confirmed exact time)
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
