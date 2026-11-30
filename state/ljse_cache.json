@@ -1,19 +1,24 @@
 {
   "events": [
     {
-      "date": "2026-11-18",
-      "note": "Sreda, 8:30 Informacija o devetmesečnem poslovanju v letu 2026 Od srede | Source: https://seonet.ljse.si/?doc_id=92028",
-      "ticker": "ZVTG"
-    },
-    {
-      "date": "2026-11-19",
-      "note": "Objava nerevidiranega poročila o poslovanju Skupine in | Source: https://seonet.ljse.si/?doc_id=92849",
+      "date": "2027-01-12",
+      "note": "Objava preliminarnih rezultatov: prihodki matične družbe in ladijskega pretovora za leto 2026 | Source: https://seonet.ljse.si/?doc_id=93377",
       "ticker": "LKPG"
     },
     {
       "date": "2027-02-03",
       "note": "Preliminarni rezultati o poslovanju v 2026 | Source: https://seonet.ljse.si/?doc_id=93304",
       "ticker": "CICG"
+    },
+    {
+      "date": "2027-02-11",
+      "note": "Četrtek, 8:30 Prva informacija o poslovanju v letu 2026 Od četrtka | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
+    },
+    {
+      "date": "2027-02-18",
+      "note": "Objava informacije o poslovanju Skupine in družbe Luka Koper, d. d. v letu 2026 | Source: https://seonet.ljse.si/?doc_id=93377",
+      "ticker": "LKPG"
     },
     {
       "date": "2027-02-25",
@@ -26,14 +31,29 @@
       "ticker": "CICG"
     },
     {
+      "date": "2027-03-04",
+      "note": "Četrtek, 8:30 Prva informacija o poslovanju v letu 2026 Od četrtka | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
+    },
+    {
       "date": "2027-03-11",
       "note": "novinarska konferenca o poslovanju v letu 2026 objava nerevidiranih nekonsolidiranih in konsolidiranih računovodskih izkazov za leto 2026 | Source: https://seonet.ljse.si/?doc_id=93344",
       "ticker": "KRKG"
     },
     {
+      "date": "2027-03-17",
+      "note": "Sreda, 8:30 Revidirano letno poročilo za leto 2026 Od srede | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
+    },
+    {
       "date": "2027-03-19",
       "note": "dne , in poročila o poslovanju v prvih devetih mesecih leta 2027, dne . | Source: https://seonet.ljse.si/?doc_id=93360",
       "ticker": "PETG"
+    },
+    {
+      "date": "2027-03-31",
+      "note": "Sreda, 8:30 Revidirano letno poročilo za leto 2026 Od srede | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
     },
     {
       "date": "2027-04-08",
@@ -46,6 +66,11 @@
       "ticker": "NLBR"
     },
     {
+      "date": "2027-04-15",
+      "note": "Objava Letnega poročila in Trajnostnega poročila 2026 | Source: https://seonet.ljse.si/?doc_id=93377",
+      "ticker": "LKPG"
+    },
+    {
       "date": "2027-04-29",
       "note": "objava poročila o poslovanju za obdobje januar - marec 2027 četrtek, 8:15 od četrtka | Source: https://seonet.ljse.si/?doc_id=93344",
       "ticker": "KRKG"
@@ -56,9 +81,24 @@
       "ticker": "NLBR"
     },
     {
+      "date": "2027-05-06",
+      "note": "Četrtek, 8:30 Informacija o trimesečnem poslovanju v letu 2027 Od četrtka | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
+    },
+    {
       "date": "2027-05-13",
       "note": "objava poročila o poslovanju za obdobje januar - marec 2027 četrtek, 8:15 od četrtka | Source: https://seonet.ljse.si/?doc_id=93344",
       "ticker": "KRKG"
+    },
+    {
+      "date": "2027-05-20",
+      "note": "Objava nerevidiranega poročila o poslovanju Skupine in | Source: https://seonet.ljse.si/?doc_id=93377",
+      "ticker": "LKPG"
+    },
+    {
+      "date": "2027-05-20",
+      "note": "Četrtek, 8:30 Informacija o trimesečnem poslovanju v letu 2027 Od četrtka | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
     },
     {
       "date": "2027-07-22",
@@ -69,6 +109,21 @@
       "date": "2027-08-05",
       "note": "Polletno poročilo 2027Četrtek, 5. 8. 202722. 7. 2027 - Četrtek | Source: https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar",
       "ticker": "NLBR"
+    },
+    {
+      "date": "2027-08-05",
+      "note": "Četrtek, 8:30 Polletno poročilo o poslovanju v letu 2027 Od četrtka | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
+    },
+    {
+      "date": "2027-08-19",
+      "note": "Objava nerevidiranega poročila o poslovanju Skupine in | Source: https://seonet.ljse.si/?doc_id=93377",
+      "ticker": "LKPG"
+    },
+    {
+      "date": "2027-08-19",
+      "note": "Četrtek, 8:30 Polletno poročilo o poslovanju v letu 2027 Od četrtka | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
     },
     {
       "date": "2027-08-26",
@@ -86,6 +141,11 @@
       "ticker": "NLBR"
     },
     {
+      "date": "2027-11-04",
+      "note": "Četrtek, 8:30 Informacija o devetmesečnem poslovanju v letu 2027 Od četrtka | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
+    },
+    {
       "date": "2027-11-11",
       "note": "četrtek, 8:15 objava poročila o poslovanju za obdobje januar - september 2027 od četrtka | Source: https://seonet.ljse.si/?doc_id=93344",
       "ticker": "KRKG"
@@ -94,6 +154,16 @@
       "date": "2027-11-11",
       "note": "Objava nerevidiranega poročila o poslovanju Skupine Telekom Slovenije | Source: https://seonet.ljse.si/?doc_id=93310",
       "ticker": "TLSG"
+    },
+    {
+      "date": "2027-11-18",
+      "note": "Objava nerevidiranega poročila o poslovanju Skupine in | Source: https://seonet.ljse.si/?doc_id=93377",
+      "ticker": "LKPG"
+    },
+    {
+      "date": "2027-11-18",
+      "note": "Četrtek, 8:30 Informacija o devetmesečnem poslovanju v letu 2027 Od četrtka | Source: https://seonet.ljse.si/?doc_id=93369",
+      "ticker": "ZVTG"
     },
     {
       "date": "2027-11-19",
