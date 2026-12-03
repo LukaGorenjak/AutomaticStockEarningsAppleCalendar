@@ -47,7 +47,7 @@ DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 DTSTAMP:20260101T000000Z
 UID:us-IREN-2026Q4-earnings@earnings-cal
-DESCRIPTION:Fiscal Period: Q4 2026\nEPS Estimate: $-0.71\nStatus: Confirme
+DESCRIPTION:Fiscal Period: Q4 2026\nEPS Estimate: $-0.71\nStatus: Estimate
  d\nTiming: approx. after 22:00 CET (Europe/Ljubljana) — approx.\, typica
  l after-close release (after 16:00 EST America/New_York\; not a confirmed 
  exact time)
@@ -97,7 +97,7 @@ DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 DTSTAMP:20260101T000000Z
 UID:us-MCD-2026Q4-earnings@earnings-cal
-DESCRIPTION:Fiscal Period: Q4 2026\nEPS Estimate: $3.17\nStatus: Confirmed
+DESCRIPTION:Fiscal Period: Q4 2026\nEPS Estimate: $3.17\nStatus: Estimated
  \nTiming: approx. before 15:30 CET (Europe/Ljubljana) — approx.\, typica
  l pre-market release (before 09:30 EST America/New_York\; not a confirmed 
  exact time)
