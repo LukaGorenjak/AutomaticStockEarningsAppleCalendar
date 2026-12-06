@@ -185,12 +185,12 @@
     <p class="subtitle">Subscribe in Apple Calendar (macOS / iOS) via <code>webcal://</code>. All event times are shown in <code>Europe/Ljubljana</code>.</p>
     <!-- (5) Data Health Bar from docs/status.json -->
     <div class="health-bar" id="health-bar">
-      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-05)</span></div>
+      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-06)</span></div>
       <div class="health-pill health-ok" data-source="seonet" title="Source healthy"><span class="health-dot"></span><strong>Source: SEONET</strong> <span class="health-meta">(OK · last update: 2026-11-30)</span></div>
-      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 0 upcoming · last update: 2026-12-05)</span></div>
-      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 10 upcoming · last update: 2026-12-05)</span></div>
-      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 34 upcoming · last update: 2026-12-05)</span></div>
-      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-05)</span></div>
+      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 0 upcoming · last update: 2026-12-06)</span></div>
+      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 10 upcoming · last update: 2026-12-06)</span></div>
+      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 34 upcoming · last update: 2026-12-06)</span></div>
+      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-06)</span></div>
     </div>
   </header>
 
@@ -692,6 +692,20 @@
         </thead>
         <tbody>
           <tr>
+            <td><code>2026-12-06</code></td>
+            <td><span class="badge badge-market">us</span></td>
+            <td><strong>MCD</strong></td>
+            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
+            <td>Updated on <code>2027-02-11</code> [description] (MCD earnings (approx. before 15:30 CET))</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-06</code></td>
+            <td><span class="badge badge-market">us</span></td>
+            <td><strong>IREN</strong></td>
+            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
+            <td>Updated on <code>2027-02-04</code> [description] (IREN earnings (approx. after 22:00 CET))</td>
+          </tr>
+          <tr>
             <td><code>2026-12-05</code></td>
             <td><span class="badge badge-market">us</span></td>
             <td><strong>TTWO</strong></td>
@@ -1027,20 +1041,6 @@
             <td><span class="badge badge-change badge-added">added</span></td>
             <td>Added on <code>2027-01-26</code> (FOMC decision)</td>
           </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>FOMC</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-12-08</code> (FOMC decision)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>ECB</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-10-27</code> (ECB decision)</td>
-          </tr>
         </tbody>
       </table>
     </div>
@@ -1212,6 +1212,32 @@
     }
   ],
   "recent_changes": [
+    {
+      "change_type": "details_changed",
+      "details": "description",
+      "market": "us",
+      "new_date": "2027-02-11",
+      "new_summary": "MCD earnings (approx. before 15:30 CET)",
+      "old_date": "2027-02-11",
+      "old_summary": "MCD earnings (approx. before 15:30 CET)",
+      "record_id": "7d741b6fe28e7ea2",
+      "run_date": "2026-12-06",
+      "ticker": "MCD",
+      "uid": "us-MCD-2026Q4-earnings@earnings-cal"
+    },
+    {
+      "change_type": "details_changed",
+      "details": "description",
+      "market": "us",
+      "new_date": "2027-02-04",
+      "new_summary": "IREN earnings (approx. after 22:00 CET)",
+      "old_date": "2027-02-04",
+      "old_summary": "IREN earnings (approx. after 22:00 CET)",
+      "record_id": "2d974741bb5ac4b2",
+      "run_date": "2026-12-06",
+      "ticker": "IREN",
+      "uid": "us-IREN-2026Q4-earnings@earnings-cal"
+    },
     {
       "change_type": "details_changed",
       "details": "description",
@@ -1835,32 +1861,6 @@
       "run_date": "2026-11-11",
       "ticker": "FOMC",
       "uid": "macro-FOMC-2027-01-26-central_bank_meeting@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2026-12-08",
-      "new_summary": "FOMC decision",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "25343e4aebe6a0c7",
-      "run_date": "2026-11-11",
-      "ticker": "FOMC",
-      "uid": "macro-FOMC-2026-12-08-central_bank_meeting@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-10-27",
-      "new_summary": "ECB decision",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "d373cdbcb93e3d62",
-      "run_date": "2026-11-11",
-      "ticker": "ECB",
-      "uid": "macro-ECB-2027-10-27-central_bank_meeting@earnings-cal"
     }
   ],
   "results": [
@@ -1967,7 +1967,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-05",
+        "last_success_date": "2026-12-06",
         "max_age_days": 3,
         "min_upcoming_events": 0,
         "stale": false,
@@ -1977,7 +1977,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-05",
+        "last_success_date": "2026-12-06",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -1987,7 +1987,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-05",
+        "last_success_date": "2026-12-06",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -1997,7 +1997,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-05",
+        "last_success_date": "2026-12-06",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2009,12 +2009,12 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-05",
+        "last_success_date": "2026-12-06",
         "max_age_days": 3,
         "stale": false
       },
       "seonet": {
-        "age_days": 4,
+        "age_days": 5,
         "errors": [],
         "healthy": true,
         "last_success_date": "2026-11-30",
@@ -2251,7 +2251,7 @@
     },
     {
       "date": "2027-02-04",
-      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $-0.71\nStatus: Confirmed\nTiming: approx. after 22:00 CET (Europe/Ljubljana) — approx., typical after-close release (after 16:00 EST America/New_York; not a confirmed exact time)",
+      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $-0.71\nStatus: Estimated\nTiming: approx. after 22:00 CET (Europe/Ljubljana) — approx., typical after-close release (after 16:00 EST America/New_York; not a confirmed exact time)",
       "end_date": null,
       "is_timed": false,
       "kind": "earnings",
@@ -2296,7 +2296,7 @@
     },
     {
       "date": "2027-02-11",
-      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $3.17\nStatus: Confirmed\nTiming: approx. before 15:30 CET (Europe/Ljubljana) — approx., typical pre-market release (before 09:30 EST America/New_York; not a confirmed exact time)",
+      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $3.17\nStatus: Estimated\nTiming: approx. before 15:30 CET (Europe/Ljubljana) — approx., typical pre-market release (before 09:30 EST America/New_York; not a confirmed exact time)",
       "end_date": null,
       "is_timed": false,
       "kind": "earnings",
