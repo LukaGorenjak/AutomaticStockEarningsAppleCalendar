@@ -643,4 +643,24 @@ DESCRIPTION:Reminder: US CPI
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FOMC decision
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271209
+DTSTAMP:20260101T000000Z
+UID:macro-FOMC-2027-12-07-central_bank_meeting@earnings-cal
+DESCRIPTION:Federal Reserve FOMC two-day monetary policy meeting with Summ
+ ary of Economic Projections (Dec 7-8\, 2027). Decision Day: 2027-12-08.\nM
+ eeting Dates: 2027-12-07 to 2027-12-08\nDecision Day: 2027-12-08\nSource: 
+ https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\nDecision 
+ Release Time: 2027-12-08 20:00 CET (Europe/Ljubljana) / 2027-12-08 14:00 E
+ ST (America/New_York)
+TRANSP:TRANSPARENT
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: FOMC decision
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
