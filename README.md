@@ -102,7 +102,7 @@ Generates deterministic iCalendar (`.ics`) feeds of upcoming stock earnings and 
 │   │   ├── base.py                # Market & EquitiesAPIMarket abstract base classes
 │   │   ├── registry.py            # Central MARKET_REGISTRY
 │   │   ├── us.py                  # USMarket (Finnhub + Yahoo Finance fallback + manual_events)
-│   │   ├── ljse.py                # LJSEMarket (ljse_events.yaml)
+│   │   ├── ljse.py                # LJSEMarket (ljse_events.yaml + state/ljse_cache.json)
 │   │   ├── macro.py               # MacroMarket (data/macro_events.yaml + online validator)
 │   │   └── eu.py                  # EUMarket (Finnhub + Yahoo Finance fallback + manual_events)
 │   └── seonet/                    # SEOnet RSS watcher & PDF candidate date extractor
@@ -179,7 +179,7 @@ macro:
   events_file: data/macro_events.yaml
 ```
 
-LJSE corporate events live in `ljse_events.yaml` and support:
+LJSE corporate events live in `ljse_events.yaml` (curated earnings, dividends, and AGMs) and are merged automatically with weekly SEOnet-scraped earnings in `state/ljse_cache.json` (curated `ljse_events.yaml` entries override cached entries on matching UIDs). The default equity lookahead window is `120` days (`--days 120`, with `365` days for LJSE annual calendars). Supported `ljse_events.yaml` kinds:
 - `earnings`
 - `dividend_decision` (requires `ticker`, `date`, `source_url`, `amount_per_share`)
 - `ex_dividend` (requires `ticker`, `date`, `source_url`)

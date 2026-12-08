@@ -185,12 +185,12 @@
     <p class="subtitle">Subscribe in Apple Calendar (macOS / iOS) via <code>webcal://</code>. All event times are shown in <code>Europe/Ljubljana</code>.</p>
     <!-- (5) Data Health Bar from docs/status.json -->
     <div class="health-bar" id="health-bar">
-      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-07)</span></div>
+      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-08)</span></div>
       <div class="health-pill health-ok" data-source="seonet" title="Source healthy"><span class="health-dot"></span><strong>Source: SEONET</strong> <span class="health-meta">(OK · last update: 2026-12-07)</span></div>
-      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 0 upcoming · last update: 2026-12-07)</span></div>
-      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 10 upcoming · last update: 2026-12-07)</span></div>
-      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 35 upcoming · last update: 2026-12-07)</span></div>
-      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-07)</span></div>
+      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 1 upcoming · last update: 2026-12-08)</span></div>
+      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 42 upcoming · last update: 2026-12-08)</span></div>
+      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 35 upcoming · last update: 2026-12-08)</span></div>
+      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-08)</span></div>
     </div>
   </header>
 
@@ -244,7 +244,7 @@
 
   <!-- (2) Upcoming Events Table (Sortable & Filterable by Market and Kind) -->
   <section class="card" id="section-upcoming">
-    <h2>2. Upcoming Events (<span id="upcoming-count">51</span>)</h2>
+    <h2>2. Upcoming Events (<span id="upcoming-count">84</span>)</h2>
     <div class="controls">
       <label for="filter-market">Market:</label>
       <select id="filter-market">
@@ -335,6 +335,14 @@
             <td><a href="https://ec.europa.eu/eurostat/web/main/news/release-calendar" target="_blank" rel="noopener">Euro area flash HICP</a></td>
             <td><code>11:00 CET</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-01-12" data-ticker="LKPG">
+            <td><code>2027-01-12</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93377" target="_blank" rel="noopener">LKPG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2027-01-13" data-ticker="US_CPI">
             <td><code>2027-01-13</code></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -375,6 +383,14 @@
             <td><a href="https://ec.europa.eu/eurostat/web/main/news/release-calendar" target="_blank" rel="noopener">Euro area flash HICP</a></td>
             <td><code>11:00 CET</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-02-03" data-ticker="CICG">
+            <td><code>2027-02-03</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>CICG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93304" target="_blank" rel="noopener">CICG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="central_bank_meeting" data-date="2027-02-03" data-ticker="ECB">
             <td><code>2027-02-03</code> <small>&rarr; 2027-02-04</small></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -407,6 +423,14 @@
             <td>TTWO earnings</td>
             <td><code>approx. after 22:00 CET</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-02-11" data-ticker="ZVTG">
+            <td><code>2027-02-11</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="us" data-kind="earnings" data-date="2027-02-11" data-ticker="ABAT">
             <td><code>2027-02-11</code></td>
             <td><span class="badge badge-market">us</span></td>
@@ -431,6 +455,22 @@
             <td><a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener">US CPI</a></td>
             <td><code>14:30 CET</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-02-18" data-ticker="LKPG">
+            <td><code>2027-02-18</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93377" target="_blank" rel="noopener">LKPG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-02-25" data-ticker="TLSG">
+            <td><code>2027-02-25</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>TLSG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93310" target="_blank" rel="noopener">TLSG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2027-03-02" data-ticker="EA_HICP">
             <td><code>2027-03-02</code></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -438,6 +478,30 @@
             <td><span class="badge badge-kind">inflation_release</span></td>
             <td><a href="https://ec.europa.eu/eurostat/web/main/news/release-calendar" target="_blank" rel="noopener">Euro area flash HICP</a></td>
             <td><code>11:00 CET</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-03-03" data-ticker="CICG">
+            <td><code>2027-03-03</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>CICG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93304" target="_blank" rel="noopener">CICG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-03-04" data-ticker="ZVTG">
+            <td><code>2027-03-04</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="eu" data-kind="earnings" data-date="2027-03-10" data-ticker="RHM.DE">
+            <td><code>2027-03-10</code></td>
+            <td><span class="badge badge-market">eu</span></td>
+            <td><strong>RHM.DE</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td>RHM.DE earnings</td>
+            <td><code>approx. 09:30-16:00 CET</code></td>
           </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2027-03-10" data-ticker="US_CPI">
             <td><code>2027-03-10</code></td>
@@ -463,6 +527,14 @@
             <td><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">FOMC decision</a></td>
             <td><code>All-day (decision: 2027-03-17 19:00 CET (Europe)</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-03-17" data-ticker="ZVTG">
+            <td><code>2027-03-17</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="central_bank_meeting" data-date="2027-03-17" data-ticker="ECB">
             <td><code>2027-03-17</code> <small>&rarr; 2027-03-18</small></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -471,6 +543,22 @@
             <td><a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html" target="_blank" rel="noopener">ECB decision</a></td>
             <td><code>All-day (decision: 2027-03-18 14:15 CET (Europe)</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-03-19" data-ticker="PETG">
+            <td><code>2027-03-19</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>PETG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93360" target="_blank" rel="noopener">PETG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-03-31" data-ticker="ZVTG">
+            <td><code>2027-03-31</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2027-04-01" data-ticker="EA_HICP">
             <td><code>2027-04-01</code></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -478,6 +566,14 @@
             <td><span class="badge badge-kind">inflation_release</span></td>
             <td><a href="https://ec.europa.eu/eurostat/web/main/news/release-calendar" target="_blank" rel="noopener">Euro area flash HICP</a></td>
             <td><code>11:00 CEST</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-04-08" data-ticker="NLBR">
+            <td><code>2027-04-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>NLBR</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar" target="_blank" rel="noopener">NLBR earnings</a></td>
+            <td><code>All-day</code></td>
           </tr>
           <tr data-market="ljse" data-kind="earnings" data-date="2027-04-08" data-ticker="KRKG">
             <td><code>2027-04-08</code></td>
@@ -495,6 +591,14 @@
             <td><a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener">US CPI</a></td>
             <td><code>14:30 CEST</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-04-15" data-ticker="LKPG">
+            <td><code>2027-04-15</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93377" target="_blank" rel="noopener">LKPG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="central_bank_meeting" data-date="2027-04-27" data-ticker="FOMC">
             <td><code>2027-04-27</code> <small>&rarr; 2027-04-28</small></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -511,6 +615,14 @@
             <td><a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html" target="_blank" rel="noopener">ECB decision</a></td>
             <td><code>All-day (decision: 2027-04-29 14:15 CEST (Europe)</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-04-29" data-ticker="KRKG">
+            <td><code>2027-04-29</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93344" target="_blank" rel="noopener">KRKG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2027-05-03" data-ticker="EA_HICP">
             <td><code>2027-05-03</code></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -519,6 +631,22 @@
             <td><a href="https://ec.europa.eu/eurostat/web/main/news/release-calendar" target="_blank" rel="noopener">Euro area flash HICP</a></td>
             <td><code>11:00 CEST</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-05-06" data-ticker="NLBR">
+            <td><code>2027-05-06</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>NLBR</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar" target="_blank" rel="noopener">NLBR earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-05-06" data-ticker="ZVTG">
+            <td><code>2027-05-06</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2027-05-12" data-ticker="US_CPI">
             <td><code>2027-05-12</code></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -526,6 +654,30 @@
             <td><span class="badge badge-kind">inflation_release</span></td>
             <td><a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener">US CPI</a></td>
             <td><code>14:30 CEST</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-05-13" data-ticker="KRKG">
+            <td><code>2027-05-13</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93344" target="_blank" rel="noopener">KRKG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-05-20" data-ticker="LKPG">
+            <td><code>2027-05-20</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93377" target="_blank" rel="noopener">LKPG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-05-20" data-ticker="ZVTG">
+            <td><code>2027-05-20</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
           </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2027-06-01" data-ticker="EA_HICP">
             <td><code>2027-06-01</code></td>
@@ -591,6 +743,14 @@
             <td><a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html" target="_blank" rel="noopener">ECB decision</a></td>
             <td><code>All-day (decision: 2027-07-22 14:15 CEST (Europe)</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-07-22" data-ticker="KRKG">
+            <td><code>2027-07-22</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93344" target="_blank" rel="noopener">KRKG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="ljse" data-kind="dividend_payment" data-date="2027-07-23" data-ticker="KRKG">
             <td><code>2027-07-23</code></td>
             <td><span class="badge badge-market">ljse</span></td>
@@ -607,6 +767,22 @@
             <td><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">FOMC decision</a></td>
             <td><code>All-day (decision: 2027-07-28 20:00 CEST (Europe)</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-08-05" data-ticker="NLBR">
+            <td><code>2027-08-05</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>NLBR</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar" target="_blank" rel="noopener">NLBR earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-08-05" data-ticker="ZVTG">
+            <td><code>2027-08-05</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2027-08-11" data-ticker="US_CPI">
             <td><code>2027-08-11</code></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -614,6 +790,30 @@
             <td><span class="badge badge-kind">inflation_release</span></td>
             <td><a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener">US CPI</a></td>
             <td><code>14:30 CEST</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-08-19" data-ticker="LKPG">
+            <td><code>2027-08-19</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93377" target="_blank" rel="noopener">LKPG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-08-19" data-ticker="ZVTG">
+            <td><code>2027-08-19</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-08-26" data-ticker="TLSG">
+            <td><code>2027-08-26</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>TLSG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93310" target="_blank" rel="noopener">TLSG earnings</a></td>
+            <td><code>All-day</code></td>
           </tr>
           <tr data-market="macro" data-kind="central_bank_meeting" data-date="2027-09-08" data-ticker="ECB">
             <td><code>2027-09-08</code> <small>&rarr; 2027-09-09</small></td>
@@ -663,6 +863,30 @@
             <td><a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html" target="_blank" rel="noopener">ECB decision</a></td>
             <td><code>All-day (decision: 2027-10-28 14:15 CEST (Europe)</code></td>
           </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-10-28" data-ticker="KRKG">
+            <td><code>2027-10-28</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93344" target="_blank" rel="noopener">KRKG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-11-04" data-ticker="NLBR">
+            <td><code>2027-11-04</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>NLBR</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar" target="_blank" rel="noopener">NLBR earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-11-04" data-ticker="ZVTG">
+            <td><code>2027-11-04</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2027-11-10" data-ticker="US_CPI">
             <td><code>2027-11-10</code></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -670,6 +894,46 @@
             <td><span class="badge badge-kind">inflation_release</span></td>
             <td><a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener">US CPI</a></td>
             <td><code>14:30 CET</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-11-11" data-ticker="KRKG">
+            <td><code>2027-11-11</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93344" target="_blank" rel="noopener">KRKG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-11-11" data-ticker="TLSG">
+            <td><code>2027-11-11</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>TLSG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93310" target="_blank" rel="noopener">TLSG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-11-18" data-ticker="LKPG">
+            <td><code>2027-11-18</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93377" target="_blank" rel="noopener">LKPG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-11-18" data-ticker="ZVTG">
+            <td><code>2027-11-18</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93369" target="_blank" rel="noopener">ZVTG earnings</a></td>
+            <td><code>All-day</code></td>
+          </tr>
+          <tr data-market="ljse" data-kind="earnings" data-date="2027-11-19" data-ticker="PETG">
+            <td><code>2027-11-19</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>PETG</strong></td>
+            <td><span class="badge badge-kind">earnings</span></td>
+            <td><a href="https://seonet.ljse.si/?doc_id=93360" target="_blank" rel="noopener">PETG earnings</a></td>
+            <td><code>All-day</code></td>
           </tr>
           <tr data-market="macro" data-kind="central_bank_meeting" data-date="2027-12-07" data-ticker="FOMC">
             <td><code>2027-12-07</code> <small>&rarr; 2027-12-08</small></td>
@@ -699,6 +963,237 @@
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-11-18</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-11-04</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-08-19</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-08-05</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-05-20</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-05-06</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-03-31</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-03-17</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-03-04</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>ZVTG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-02-11</code> (ZVTG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>TLSG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-11-11</code> (TLSG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>TLSG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-08-26</code> (TLSG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>TLSG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-02-25</code> (TLSG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>PETG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-11-19</code> (PETG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>PETG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-03-19</code> (PETG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>NLBR</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-11-04</code> (NLBR earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>NLBR</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-08-05</code> (NLBR earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>NLBR</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-05-06</code> (NLBR earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>NLBR</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-04-08</code> (NLBR earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-11-18</code> (LKPG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-08-19</code> (LKPG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-05-20</code> (LKPG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-04-15</code> (LKPG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-02-18</code> (LKPG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>LKPG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-01-12</code> (LKPG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-11-11</code> (KRKG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-10-28</code> (KRKG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-07-22</code> (KRKG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-05-13</code> (KRKG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>KRKG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-04-29</code> (KRKG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>CICG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-03-03</code> (CICG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">ljse</span></td>
+            <td><strong>CICG</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-02-03</code> (CICG earnings)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-08</code></td>
+            <td><span class="badge badge-market">eu</span></td>
+            <td><strong>RHM.DE</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-03-10</code> (RHM.DE earnings (approx. 09:30-16:00 CET))</td>
+          </tr>
           <tr>
             <td><code>2026-12-07</code></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -817,237 +1312,6 @@
             <td><strong>MCD</strong></td>
             <td><span class="badge badge-change badge-added">added</span></td>
             <td>Added on <code>2027-02-11</code> (MCD earnings (approx. before 15:30 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-24</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>TTWO</strong></td>
-            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
-            <td>Updated on <code>2027-02-09</code> [description] (TTWO earnings (approx. after 22:00 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-24</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>MSFT</strong></td>
-            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
-            <td>Updated on <code>2027-01-27</code> [description] (MSFT earnings (approx. after 22:00 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-14</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>ABAT</strong></td>
-            <td><span class="badge badge-change badge-date_changed">date_changed</span></td>
-            <td><strong>2026-11-13 &rarr; 2027-02-11</strong> (ABAT earnings (approx. before 15:30 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-13</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>ABAT</strong></td>
-            <td><span class="badge badge-change badge-removed">removed</span></td>
-            <td>Removed future event (was <code>2026-11-13</code> · ABAT earnings (approx. before 15:30 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-13</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>ABAT</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-11-13</code> (ABAT earnings (approx. before 15:30 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>TTWO</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-02-09</code> (TTWO earnings (approx. after 22:00 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>NVO</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-02-03</code> (NVO earnings (approx. before 15:30 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>MSFT</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-01-27</code> (MSFT earnings (approx. after 22:00 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>IREN</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-02-04</code> (IREN earnings (approx. after 22:00 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>ABAT</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-11-13</code> (ABAT earnings (approx. before 15:30 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">ljse</span></td>
-            <td><strong>ZVTG</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-11-18</code> (ZVTG Q1–Q3 2026 Business Results)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">ljse</span></td>
-            <td><strong>PETG</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-11-20</code> (PETG Q1–Q3 2026 Interim Report)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">ljse</span></td>
-            <td><strong>NLBR</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-12-22</code> (NLBR Dividend Payment (Proposed 2nd Tranche))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">ljse</span></td>
-            <td><strong>NLBR</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-12-21</code> (NLBR Dividend Record Date (Proposed 2nd Tranche))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">ljse</span></td>
-            <td><strong>NLBR</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-12-18</code> (NLBR Ex-Dividend Date (Proposed 2nd Tranche))</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-12</code></td>
-            <td><span class="badge badge-market">ljse</span></td>
-            <td><strong>NLBR</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-12-14</code> (NLBR General Meeting of Shareholders)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-11-10</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-10-14</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-09-14</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-08-11</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-07-14</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-06-10</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-05-12</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-04-13</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-03-10</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-02-11</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-01-13</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2026-12-10</code> (US CPI)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>FOMC</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-10-26</code> (FOMC decision)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>FOMC</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-09-14</code> (FOMC decision)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>FOMC</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-07-27</code> (FOMC decision)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>FOMC</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-06-08</code> (FOMC decision)</td>
-          </tr>
-          <tr>
-            <td><code>2026-11-11</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>FOMC</strong></td>
-            <td><span class="badge badge-change badge-added">added</span></td>
-            <td>Added on <code>2027-04-27</code> (FOMC decision)</td>
           </tr>
         </tbody>
       </table>
@@ -1220,6 +1484,435 @@
     }
   ],
   "recent_changes": [
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-11-18",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "8c234c638cf50742",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-11-18-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-11-04",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "bfdbea7c0c0f49a8",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-11-04-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-08-19",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "b398917eade9d0db",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-08-19-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-08-05",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "26edfc72633ff28b",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-08-05-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-05-20",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "74b03e6fb7cc9783",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-05-20-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-05-06",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "e07c1a226f98dc72",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-05-06-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-03-31",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "8027a6b547274229",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-03-31-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-03-17",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "b76e7fbd4565d1da",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-03-17-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-03-04",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "5de17048479ca7f7",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-03-04-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-02-11",
+      "new_summary": "ZVTG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "17e17584f0ac7d40",
+      "run_date": "2026-12-08",
+      "ticker": "ZVTG",
+      "uid": "ljse-ZVTG-2027-02-11-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-11-11",
+      "new_summary": "TLSG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "3b9ec77042836996",
+      "run_date": "2026-12-08",
+      "ticker": "TLSG",
+      "uid": "ljse-TLSG-2027-11-11-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-08-26",
+      "new_summary": "TLSG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "315d30f048b3b5c4",
+      "run_date": "2026-12-08",
+      "ticker": "TLSG",
+      "uid": "ljse-TLSG-2027-08-26-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-02-25",
+      "new_summary": "TLSG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "4719dade49bd1cf2",
+      "run_date": "2026-12-08",
+      "ticker": "TLSG",
+      "uid": "ljse-TLSG-2027-02-25-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-11-19",
+      "new_summary": "PETG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "324c74ff2781ed13",
+      "run_date": "2026-12-08",
+      "ticker": "PETG",
+      "uid": "ljse-PETG-2027-11-19-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-03-19",
+      "new_summary": "PETG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "287d7aba8ab33508",
+      "run_date": "2026-12-08",
+      "ticker": "PETG",
+      "uid": "ljse-PETG-2027-03-19-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-11-04",
+      "new_summary": "NLBR earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "6a8ce4a1a69b86c8",
+      "run_date": "2026-12-08",
+      "ticker": "NLBR",
+      "uid": "ljse-NLBR-2027-11-04-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-08-05",
+      "new_summary": "NLBR earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "936fc3bc76503901",
+      "run_date": "2026-12-08",
+      "ticker": "NLBR",
+      "uid": "ljse-NLBR-2027-08-05-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-05-06",
+      "new_summary": "NLBR earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "bb614a8a4fddfed7",
+      "run_date": "2026-12-08",
+      "ticker": "NLBR",
+      "uid": "ljse-NLBR-2027-05-06-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-04-08",
+      "new_summary": "NLBR earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "1a64f28e4c41b973",
+      "run_date": "2026-12-08",
+      "ticker": "NLBR",
+      "uid": "ljse-NLBR-2027-04-08-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-11-18",
+      "new_summary": "LKPG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "d8fa604d67c4bde4",
+      "run_date": "2026-12-08",
+      "ticker": "LKPG",
+      "uid": "ljse-LKPG-2027-11-18-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-08-19",
+      "new_summary": "LKPG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "83f4fda97324dc08",
+      "run_date": "2026-12-08",
+      "ticker": "LKPG",
+      "uid": "ljse-LKPG-2027-08-19-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-05-20",
+      "new_summary": "LKPG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "17e15c56e0f7e71d",
+      "run_date": "2026-12-08",
+      "ticker": "LKPG",
+      "uid": "ljse-LKPG-2027-05-20-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-04-15",
+      "new_summary": "LKPG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "da5c05ee261689da",
+      "run_date": "2026-12-08",
+      "ticker": "LKPG",
+      "uid": "ljse-LKPG-2027-04-15-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-02-18",
+      "new_summary": "LKPG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "d406dc459d733eca",
+      "run_date": "2026-12-08",
+      "ticker": "LKPG",
+      "uid": "ljse-LKPG-2027-02-18-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-01-12",
+      "new_summary": "LKPG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "d0f44db016efdb38",
+      "run_date": "2026-12-08",
+      "ticker": "LKPG",
+      "uid": "ljse-LKPG-2027-01-12-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-11-11",
+      "new_summary": "KRKG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "0946dafbaa35dcd2",
+      "run_date": "2026-12-08",
+      "ticker": "KRKG",
+      "uid": "ljse-KRKG-2027-11-11-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-10-28",
+      "new_summary": "KRKG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "456e0e3c29941f2f",
+      "run_date": "2026-12-08",
+      "ticker": "KRKG",
+      "uid": "ljse-KRKG-2027-10-28-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-07-22",
+      "new_summary": "KRKG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "54abec618fbb3012",
+      "run_date": "2026-12-08",
+      "ticker": "KRKG",
+      "uid": "ljse-KRKG-2027-07-22-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-05-13",
+      "new_summary": "KRKG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "198487e99d3afd27",
+      "run_date": "2026-12-08",
+      "ticker": "KRKG",
+      "uid": "ljse-KRKG-2027-05-13-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-04-29",
+      "new_summary": "KRKG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "d75a983c5ea92a2c",
+      "run_date": "2026-12-08",
+      "ticker": "KRKG",
+      "uid": "ljse-KRKG-2027-04-29-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-03-03",
+      "new_summary": "CICG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "8080b89319eaa7d4",
+      "run_date": "2026-12-08",
+      "ticker": "CICG",
+      "uid": "ljse-CICG-2027-03-03-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "ljse",
+      "new_date": "2027-02-03",
+      "new_summary": "CICG earnings",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "c67b2bc4a464d377",
+      "run_date": "2026-12-08",
+      "ticker": "CICG",
+      "uid": "ljse-CICG-2027-02-03-earnings@earnings-cal"
+    },
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "eu",
+      "new_date": "2027-03-10",
+      "new_summary": "RHM.DE earnings (approx. 09:30-16:00 CET)",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "76b0a0c4d9605be4",
+      "run_date": "2026-12-08",
+      "ticker": "RHM.DE",
+      "uid": "eu-RHM.DE-2026Q4-earnings@earnings-cal"
+    },
     {
       "change_type": "added",
       "details": null,
@@ -1440,435 +2133,6 @@
       "run_date": "2026-11-24",
       "ticker": "MCD",
       "uid": "us-MCD-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "details_changed",
-      "details": "description",
-      "market": "us",
-      "new_date": "2027-02-09",
-      "new_summary": "TTWO earnings (approx. after 22:00 CET)",
-      "old_date": "2027-02-09",
-      "old_summary": "TTWO earnings (approx. after 22:00 CET)",
-      "record_id": "ca0def29674f316f",
-      "run_date": "2026-11-24",
-      "ticker": "TTWO",
-      "uid": "us-TTWO-2026Q3-earnings@earnings-cal"
-    },
-    {
-      "change_type": "details_changed",
-      "details": "description",
-      "market": "us",
-      "new_date": "2027-01-27",
-      "new_summary": "MSFT earnings (approx. after 22:00 CET)",
-      "old_date": "2027-01-27",
-      "old_summary": "MSFT earnings (approx. after 22:00 CET)",
-      "record_id": "454726aa5983c454",
-      "run_date": "2026-11-24",
-      "ticker": "MSFT",
-      "uid": "us-MSFT-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "date_changed",
-      "details": null,
-      "market": "us",
-      "new_date": "2027-02-11",
-      "new_summary": "ABAT earnings (approx. before 15:30 CET)",
-      "old_date": "2026-11-13",
-      "old_summary": "ABAT earnings (approx. before 15:30 CET)",
-      "record_id": "103398080d3c9c6d",
-      "run_date": "2026-11-14",
-      "ticker": "ABAT",
-      "uid": "us-ABAT-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "removed",
-      "details": null,
-      "market": "us",
-      "new_date": null,
-      "new_summary": null,
-      "old_date": "2026-11-13",
-      "old_summary": "ABAT earnings (approx. before 15:30 CET)",
-      "record_id": "523fcb633a222a1b",
-      "run_date": "2026-11-13",
-      "ticker": "ABAT",
-      "uid": "us-ABAT-2026Q3-earnings@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "us",
-      "new_date": "2026-11-13",
-      "new_summary": "ABAT earnings (approx. before 15:30 CET)",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "2b4fd325a3336443",
-      "run_date": "2026-11-13",
-      "ticker": "ABAT",
-      "uid": "us-ABAT-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "us",
-      "new_date": "2027-02-09",
-      "new_summary": "TTWO earnings (approx. after 22:00 CET)",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "ae616d04165bd97a",
-      "run_date": "2026-11-12",
-      "ticker": "TTWO",
-      "uid": "us-TTWO-2026Q3-earnings@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "us",
-      "new_date": "2027-02-03",
-      "new_summary": "NVO earnings (approx. before 15:30 CET)",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "65cebb56792a2e4e",
-      "run_date": "2026-11-12",
-      "ticker": "NVO",
-      "uid": "us-NVO-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "us",
-      "new_date": "2027-01-27",
-      "new_summary": "MSFT earnings (approx. after 22:00 CET)",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "f2c1ab4fbc690933",
-      "run_date": "2026-11-12",
-      "ticker": "MSFT",
-      "uid": "us-MSFT-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "us",
-      "new_date": "2027-02-04",
-      "new_summary": "IREN earnings (approx. after 22:00 CET)",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "362a47a62a8b8de0",
-      "run_date": "2026-11-12",
-      "ticker": "IREN",
-      "uid": "us-IREN-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "us",
-      "new_date": "2026-11-13",
-      "new_summary": "ABAT earnings (approx. before 15:30 CET)",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "83b89371a88436b1",
-      "run_date": "2026-11-12",
-      "ticker": "ABAT",
-      "uid": "us-ABAT-2026Q3-earnings@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "ljse",
-      "new_date": "2026-11-18",
-      "new_summary": "ZVTG Q1–Q3 2026 Business Results",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "c1df26d98e016a83",
-      "run_date": "2026-11-12",
-      "ticker": "ZVTG",
-      "uid": "ljse-ZVTG-2026-11-18-earnings@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "ljse",
-      "new_date": "2026-11-20",
-      "new_summary": "PETG Q1–Q3 2026 Interim Report",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "29dd1047ff550a94",
-      "run_date": "2026-11-12",
-      "ticker": "PETG",
-      "uid": "ljse-PETG-2026-11-20-earnings@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "ljse",
-      "new_date": "2026-12-22",
-      "new_summary": "NLBR Dividend Payment (Proposed 2nd Tranche)",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "d7e891fab40c6fce",
-      "run_date": "2026-11-12",
-      "ticker": "NLBR",
-      "uid": "ljse-NLBR-2026-12-22-dividend_payment@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "ljse",
-      "new_date": "2026-12-21",
-      "new_summary": "NLBR Dividend Record Date (Proposed 2nd Tranche)",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "d6029d453cd336bc",
-      "run_date": "2026-11-12",
-      "ticker": "NLBR",
-      "uid": "ljse-NLBR-2026-12-21-record_date@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "ljse",
-      "new_date": "2026-12-18",
-      "new_summary": "NLBR Ex-Dividend Date (Proposed 2nd Tranche)",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "45cc6efc120006a6",
-      "run_date": "2026-11-12",
-      "ticker": "NLBR",
-      "uid": "ljse-NLBR-2026-12-18-ex_dividend@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "ljse",
-      "new_date": "2026-12-14",
-      "new_summary": "NLBR General Meeting of Shareholders",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "3c7bbae4b6e97b13",
-      "run_date": "2026-11-12",
-      "ticker": "NLBR",
-      "uid": "ljse-NLBR-2026-12-14-agm@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-11-10",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "0301ba4eaacf647f",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-11-10-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-10-14",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "fb944a79a61da2c5",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-10-14-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-09-14",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "17703040bf610154",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-09-14-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-08-11",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "52861b27a0d92208",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-08-11-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-07-14",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "2641dd7844c29345",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-07-14-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-06-10",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "93cf9ee5e6383268",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-06-10-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-05-12",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "6561d81667df6a19",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-05-12-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-04-13",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "954e02bb59be30eb",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-04-13-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-03-10",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "bed126f76d5ffbaf",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-03-10-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-02-11",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "ce33daa4c200252c",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-02-11-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-01-13",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "90b4952abfd49a16",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2027-01-13-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2026-12-10",
-      "new_summary": "US CPI",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "554b1c92ddfd024f",
-      "run_date": "2026-11-11",
-      "ticker": "US_CPI",
-      "uid": "macro-US_CPI-2026-12-10-inflation_release@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-10-26",
-      "new_summary": "FOMC decision",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "2b6e735281da4ddc",
-      "run_date": "2026-11-11",
-      "ticker": "FOMC",
-      "uid": "macro-FOMC-2027-10-26-central_bank_meeting@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-09-14",
-      "new_summary": "FOMC decision",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "d3499837ffed1929",
-      "run_date": "2026-11-11",
-      "ticker": "FOMC",
-      "uid": "macro-FOMC-2027-09-14-central_bank_meeting@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-07-27",
-      "new_summary": "FOMC decision",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "38cce26f6198da32",
-      "run_date": "2026-11-11",
-      "ticker": "FOMC",
-      "uid": "macro-FOMC-2027-07-27-central_bank_meeting@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-06-08",
-      "new_summary": "FOMC decision",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "ff7f3303666c3a62",
-      "run_date": "2026-11-11",
-      "ticker": "FOMC",
-      "uid": "macro-FOMC-2027-06-08-central_bank_meeting@earnings-cal"
-    },
-    {
-      "change_type": "added",
-      "details": null,
-      "market": "macro",
-      "new_date": "2027-04-27",
-      "new_summary": "FOMC decision",
-      "old_date": null,
-      "old_summary": null,
-      "record_id": "d84fe1cc8d4de1eb",
-      "run_date": "2026-11-11",
-      "ticker": "FOMC",
-      "uid": "macro-FOMC-2027-04-27-central_bank_meeting@earnings-cal"
     }
   ],
   "results": [
@@ -1975,27 +2239,27 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-07",
+        "last_success_date": "2026-12-08",
         "max_age_days": 3,
         "min_upcoming_events": 0,
         "stale": false,
-        "upcoming_events": 0
+        "upcoming_events": 1
       },
       "ljse": {
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-07",
+        "last_success_date": "2026-12-08",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
-        "upcoming_events": 10
+        "upcoming_events": 42
       },
       "macro": {
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-07",
+        "last_success_date": "2026-12-08",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2005,7 +2269,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-07",
+        "last_success_date": "2026-12-08",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2017,7 +2281,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-07",
+        "last_success_date": "2026-12-08",
         "max_age_days": 3,
         "stale": false
       },
@@ -2153,6 +2417,21 @@
       "uid": "macro-EA_HICP-2027-01-06-inflation_release@earnings-cal"
     },
     {
+      "date": "2027-01-12",
+      "description": "Objava preliminarnih rezultatov: prihodki matične družbe in ladijskega pretovora za leto 2026\nSource: https://seonet.ljse.si/?doc_id=93377\nTiming: Unknown (all-day; market date: 2027-01-12, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93377",
+      "summary": "LKPG earnings",
+      "ticker": "LKPG",
+      "title": "LKPG earnings",
+      "uid": "ljse-LKPG-2027-01-12-earnings@earnings-cal"
+    },
+    {
       "date": "2027-01-13",
       "description": "U.S. BLS Consumer Price Index release (Reference Month: December 2026).\nTime: 08:30\nSource: https://www.bls.gov/schedule/news_release/cpi.htm\nLocal Time: 2027-01-13 14:30 CET (Europe/Ljubljana)\nMarket Time: 2027-01-13 08:30 EST (America/New_York)",
       "end_date": null,
@@ -2229,6 +2508,21 @@
     },
     {
       "date": "2027-02-03",
+      "description": "Preliminarni rezultati o poslovanju v 2026\nSource: https://seonet.ljse.si/?doc_id=93304\nTiming: Unknown (all-day; market date: 2027-02-03, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93304",
+      "summary": "CICG earnings",
+      "ticker": "CICG",
+      "title": "CICG earnings",
+      "uid": "ljse-CICG-2027-02-03-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-02-03",
       "description": "ECB Governing Council monetary policy meeting in Frankfurt (Feb 3-4, 2027). Decision Day: 2027-02-04.\nMeeting Dates: 2027-02-03 to 2027-02-04\nDecision Day: 2027-02-04\nSource: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\nDecision Release Time: 2027-02-04 14:15 CET (Europe/Ljubljana) / 2027-02-04 14:15 CET (Europe/Berlin)",
       "end_date": "2027-02-04",
       "is_timed": false,
@@ -2289,6 +2583,21 @@
     },
     {
       "date": "2027-02-11",
+      "description": "Četrtek, 8:30 Prva informacija o poslovanju v letu 2026 Od četrtka\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-02-11, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-02-11-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-02-11",
       "description": "Fiscal Period: Q4 2026\nStatus: Estimated\nTiming: approx. before 15:30 CET (Europe/Ljubljana) — approx., typical pre-market release (before 09:30 EST America/New_York; not a confirmed exact time)",
       "end_date": null,
       "is_timed": false,
@@ -2333,6 +2642,36 @@
       "uid": "macro-US_CPI-2027-02-11-inflation_release@earnings-cal"
     },
     {
+      "date": "2027-02-18",
+      "description": "Objava informacije o poslovanju Skupine in družbe Luka Koper, d. d. v letu 2026\nSource: https://seonet.ljse.si/?doc_id=93377\nTiming: Unknown (all-day; market date: 2027-02-18, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93377",
+      "summary": "LKPG earnings",
+      "ticker": "LKPG",
+      "title": "LKPG earnings",
+      "uid": "ljse-LKPG-2027-02-18-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-02-25",
+      "description": "Objava nerevidiranih rezultatov poslovanja Skupine Telekom Slovenije in družbe Telekom Slovenije, d.d., za leto 2026\nSource: https://seonet.ljse.si/?doc_id=93310\nTiming: Unknown (all-day; market date: 2027-02-25, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93310",
+      "summary": "TLSG earnings",
+      "ticker": "TLSG",
+      "title": "TLSG earnings",
+      "uid": "ljse-TLSG-2027-02-25-earnings@earnings-cal"
+    },
+    {
       "date": "2027-03-02",
       "description": "Eurostat euro-area annual inflation flash estimate (Reference Month: February 2027).\nTime: 11:00\nSource: https://ec.europa.eu/eurostat/web/main/news/release-calendar\nLocal Time: 2027-03-02 11:00 CET (Europe/Ljubljana)\nMarket Time: 2027-03-02 11:00 CET (Europe/Brussels)",
       "end_date": null,
@@ -2346,6 +2685,51 @@
       "ticker": "EA_HICP",
       "title": "Euro area flash HICP",
       "uid": "macro-EA_HICP-2027-03-02-inflation_release@earnings-cal"
+    },
+    {
+      "date": "2027-03-03",
+      "description": "Objava nerevidiranega Letnega poročila o poslovanju Cinkarne Celje, d. d., za leto 2026\nSource: https://seonet.ljse.si/?doc_id=93304\nTiming: Unknown (all-day; market date: 2027-03-03, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93304",
+      "summary": "CICG earnings",
+      "ticker": "CICG",
+      "title": "CICG earnings",
+      "uid": "ljse-CICG-2027-03-03-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-03-04",
+      "description": "Četrtek, 8:30 Prva informacija o poslovanju v letu 2026 Od četrtka\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-03-04, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-03-04-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-03-10",
+      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $16.08\nStatus: Estimated\nTiming: approx. 09:30-16:00 CET (Europe/Ljubljana) — approx., typical during-market-hours release (09:30-16:00 CET Europe/Berlin; not a confirmed exact time)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "approx. 09:30-16:00 CET",
+      "market": "eu",
+      "sort_time": "12:00",
+      "source_url": "",
+      "summary": "RHM.DE earnings (approx. 09:30-16:00 CET)",
+      "ticker": "RHM.DE",
+      "title": "RHM.DE earnings",
+      "uid": "eu-RHM.DE-2026Q4-earnings@earnings-cal"
     },
     {
       "date": "2027-03-10",
@@ -2394,6 +2778,21 @@
     },
     {
       "date": "2027-03-17",
+      "description": "Sreda, 8:30 Revidirano letno poročilo za leto 2026 Od srede\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-03-17, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-03-17-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-03-17",
       "description": "ECB Governing Council monetary policy meeting in Frankfurt with macroeconomic projections (Mar 17-18, 2027). Decision Day: 2027-03-18.\nMeeting Dates: 2027-03-17 to 2027-03-18\nDecision Day: 2027-03-18\nSource: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\nDecision Release Time: 2027-03-18 14:15 CET (Europe/Ljubljana) / 2027-03-18 14:15 CET (Europe/Berlin)",
       "end_date": "2027-03-18",
       "is_timed": false,
@@ -2406,6 +2805,36 @@
       "ticker": "ECB",
       "title": "ECB decision",
       "uid": "macro-ECB-2027-03-17-central_bank_meeting@earnings-cal"
+    },
+    {
+      "date": "2027-03-19",
+      "description": "dne , in poročila o poslovanju v prvih devetih mesecih leta 2027, dne .\nSource: https://seonet.ljse.si/?doc_id=93360\nTiming: Unknown (all-day; market date: 2027-03-19, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93360",
+      "summary": "PETG earnings",
+      "ticker": "PETG",
+      "title": "PETG earnings",
+      "uid": "ljse-PETG-2027-03-19-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-03-31",
+      "description": "Sreda, 8:30 Revidirano letno poročilo za leto 2026 Od srede\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-03-31, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-03-31-earnings@earnings-cal"
     },
     {
       "date": "2027-04-01",
@@ -2421,6 +2850,21 @@
       "ticker": "EA_HICP",
       "title": "Euro area flash HICP",
       "uid": "macro-EA_HICP-2027-04-01-inflation_release@earnings-cal"
+    },
+    {
+      "date": "2027-04-08",
+      "description": "Letno poročilo 2026Četrtek\nSource: https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar\nTiming: Unknown (all-day; market date: 2027-04-08, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar",
+      "summary": "NLBR earnings",
+      "ticker": "NLBR",
+      "title": "NLBR earnings",
+      "uid": "ljse-NLBR-2027-04-08-earnings@earnings-cal"
     },
     {
       "date": "2027-04-08",
@@ -2453,6 +2897,21 @@
       "uid": "macro-US_CPI-2027-04-13-inflation_release@earnings-cal"
     },
     {
+      "date": "2027-04-15",
+      "description": "Objava Letnega poročila in Trajnostnega poročila 2026\nSource: https://seonet.ljse.si/?doc_id=93377\nTiming: Unknown (all-day; market date: 2027-04-15, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93377",
+      "summary": "LKPG earnings",
+      "ticker": "LKPG",
+      "title": "LKPG earnings",
+      "uid": "ljse-LKPG-2027-04-15-earnings@earnings-cal"
+    },
+    {
       "date": "2027-04-27",
       "description": "Federal Reserve FOMC two-day monetary policy meeting (Apr 27-28, 2027). Decision Day: 2027-04-28.\nMeeting Dates: 2027-04-27 to 2027-04-28\nDecision Day: 2027-04-28\nSource: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\nDecision Release Time: 2027-04-28 20:00 CEST (Europe/Ljubljana) / 2027-04-28 14:00 EDT (America/New_York)",
       "end_date": "2027-04-28",
@@ -2483,6 +2942,21 @@
       "uid": "macro-ECB-2027-04-28-central_bank_meeting@earnings-cal"
     },
     {
+      "date": "2027-04-29",
+      "description": "objava poročila o poslovanju za obdobje januar - marec 2027 četrtek, 8:15 od četrtka\nSource: https://seonet.ljse.si/?doc_id=93344\nTiming: Unknown (all-day; market date: 2027-04-29, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93344",
+      "summary": "KRKG earnings",
+      "ticker": "KRKG",
+      "title": "KRKG earnings",
+      "uid": "ljse-KRKG-2027-04-29-earnings@earnings-cal"
+    },
+    {
       "date": "2027-05-03",
       "description": "Eurostat euro-area annual inflation flash estimate (Reference Month: April 2027).\nTime: 11:00\nSource: https://ec.europa.eu/eurostat/web/main/news/release-calendar\nLocal Time: 2027-05-03 11:00 CEST (Europe/Ljubljana)\nMarket Time: 2027-05-03 11:00 CEST (Europe/Brussels)",
       "end_date": null,
@@ -2498,6 +2972,36 @@
       "uid": "macro-EA_HICP-2027-05-03-inflation_release@earnings-cal"
     },
     {
+      "date": "2027-05-06",
+      "description": "Medletno poročilo - marec 2027Četrtek, 6. 5. 202722. 4. 2027 - Četrtek\nSource: https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar\nTiming: Unknown (all-day; market date: 2027-05-06, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar",
+      "summary": "NLBR earnings",
+      "ticker": "NLBR",
+      "title": "NLBR earnings",
+      "uid": "ljse-NLBR-2027-05-06-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-05-06",
+      "description": "Četrtek, 8:30 Informacija o trimesečnem poslovanju v letu 2027 Od četrtka\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-05-06, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-05-06-earnings@earnings-cal"
+    },
+    {
       "date": "2027-05-12",
       "description": "U.S. BLS Consumer Price Index release (Reference Month: April 2027).\nTime: 08:30\nSource: https://www.bls.gov/schedule/news_release/cpi.htm\nLocal Time: 2027-05-12 14:30 CEST (Europe/Ljubljana)\nMarket Time: 2027-05-12 08:30 EDT (America/New_York)",
       "end_date": null,
@@ -2511,6 +3015,51 @@
       "ticker": "US_CPI",
       "title": "US CPI",
       "uid": "macro-US_CPI-2027-05-12-inflation_release@earnings-cal"
+    },
+    {
+      "date": "2027-05-13",
+      "description": "objava poročila o poslovanju za obdobje januar - marec 2027 četrtek, 8:15 od četrtka\nSource: https://seonet.ljse.si/?doc_id=93344\nTiming: Unknown (all-day; market date: 2027-05-13, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93344",
+      "summary": "KRKG earnings",
+      "ticker": "KRKG",
+      "title": "KRKG earnings",
+      "uid": "ljse-KRKG-2027-05-13-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-05-20",
+      "description": "Objava nerevidiranega poročila o poslovanju Skupine in\nSource: https://seonet.ljse.si/?doc_id=93377\nTiming: Unknown (all-day; market date: 2027-05-20, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93377",
+      "summary": "LKPG earnings",
+      "ticker": "LKPG",
+      "title": "LKPG earnings",
+      "uid": "ljse-LKPG-2027-05-20-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-05-20",
+      "description": "Četrtek, 8:30 Informacija o trimesečnem poslovanju v letu 2027 Od četrtka\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-05-20, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-05-20-earnings@earnings-cal"
     },
     {
       "date": "2027-06-01",
@@ -2633,6 +3182,21 @@
       "uid": "macro-ECB-2027-07-21-central_bank_meeting@earnings-cal"
     },
     {
+      "date": "2027-07-22",
+      "description": "četrtek, 8:15 objava polletnega poročila za leto 2027\nSource: https://seonet.ljse.si/?doc_id=93344\nTiming: Unknown (all-day; market date: 2027-07-22, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93344",
+      "summary": "KRKG earnings",
+      "ticker": "KRKG",
+      "title": "KRKG earnings",
+      "uid": "ljse-KRKG-2027-07-22-earnings@earnings-cal"
+    },
+    {
       "date": "2027-07-23",
       "description": "Izplačilo dividend delničarjem družbe Krka, d. d., Novo mesto\nSource: https://seonet.ljse.si/?doc_id=92042\nTiming: Unknown (all-day; market date: 2027-07-23, market timezone: Europe/Ljubljana)",
       "end_date": null,
@@ -2663,6 +3227,36 @@
       "uid": "macro-FOMC-2027-07-27-central_bank_meeting@earnings-cal"
     },
     {
+      "date": "2027-08-05",
+      "description": "Polletno poročilo 2027Četrtek, 5. 8. 202722. 7. 2027 - Četrtek\nSource: https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar\nTiming: Unknown (all-day; market date: 2027-08-05, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar",
+      "summary": "NLBR earnings",
+      "ticker": "NLBR",
+      "title": "NLBR earnings",
+      "uid": "ljse-NLBR-2027-08-05-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-08-05",
+      "description": "Četrtek, 8:30 Polletno poročilo o poslovanju v letu 2027 Od četrtka\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-08-05, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-08-05-earnings@earnings-cal"
+    },
+    {
       "date": "2027-08-11",
       "description": "U.S. BLS Consumer Price Index release (Reference Month: July 2027).\nTime: 08:30\nSource: https://www.bls.gov/schedule/news_release/cpi.htm\nLocal Time: 2027-08-11 14:30 CEST (Europe/Ljubljana)\nMarket Time: 2027-08-11 08:30 EDT (America/New_York)",
       "end_date": null,
@@ -2676,6 +3270,51 @@
       "ticker": "US_CPI",
       "title": "US CPI",
       "uid": "macro-US_CPI-2027-08-11-inflation_release@earnings-cal"
+    },
+    {
+      "date": "2027-08-19",
+      "description": "Objava nerevidiranega poročila o poslovanju Skupine in\nSource: https://seonet.ljse.si/?doc_id=93377\nTiming: Unknown (all-day; market date: 2027-08-19, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93377",
+      "summary": "LKPG earnings",
+      "ticker": "LKPG",
+      "title": "LKPG earnings",
+      "uid": "ljse-LKPG-2027-08-19-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-08-19",
+      "description": "Četrtek, 8:30 Polletno poročilo o poslovanju v letu 2027 Od četrtka\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-08-19, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-08-19-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-08-26",
+      "description": "Objava nerevidiranega poročila o poslovanju Skupine Telekom Slovenije\nSource: https://seonet.ljse.si/?doc_id=93310\nTiming: Unknown (all-day; market date: 2027-08-26, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93310",
+      "summary": "TLSG earnings",
+      "ticker": "TLSG",
+      "title": "TLSG earnings",
+      "uid": "ljse-TLSG-2027-08-26-earnings@earnings-cal"
     },
     {
       "date": "2027-09-08",
@@ -2768,6 +3407,51 @@
       "uid": "macro-ECB-2027-10-27-central_bank_meeting@earnings-cal"
     },
     {
+      "date": "2027-10-28",
+      "description": "četrtek, 8:15 objava poročila o poslovanju za obdobje januar - september 2027 od četrtka\nSource: https://seonet.ljse.si/?doc_id=93344\nTiming: Unknown (all-day; market date: 2027-10-28, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93344",
+      "summary": "KRKG earnings",
+      "ticker": "KRKG",
+      "title": "KRKG earnings",
+      "uid": "ljse-KRKG-2027-10-28-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-11-04",
+      "description": "Medletno poročilo - september 2027Četrtek, 4. 11. 202721. 10. 2027 - Četrtek\nSource: https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar\nTiming: Unknown (all-day; market date: 2027-11-04, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://www.nlbgroup.com/si-sl/vlagatelji/financni-koledar",
+      "summary": "NLBR earnings",
+      "ticker": "NLBR",
+      "title": "NLBR earnings",
+      "uid": "ljse-NLBR-2027-11-04-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-11-04",
+      "description": "Četrtek, 8:30 Informacija o devetmesečnem poslovanju v letu 2027 Od četrtka\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-11-04, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-11-04-earnings@earnings-cal"
+    },
+    {
       "date": "2027-11-10",
       "description": "U.S. BLS Consumer Price Index release (Reference Month: October 2027).\nTime: 08:30\nSource: https://www.bls.gov/schedule/news_release/cpi.htm\nLocal Time: 2027-11-10 14:30 CET (Europe/Ljubljana)\nMarket Time: 2027-11-10 08:30 EST (America/New_York)",
       "end_date": null,
@@ -2781,6 +3465,81 @@
       "ticker": "US_CPI",
       "title": "US CPI",
       "uid": "macro-US_CPI-2027-11-10-inflation_release@earnings-cal"
+    },
+    {
+      "date": "2027-11-11",
+      "description": "četrtek, 8:15 objava poročila o poslovanju za obdobje januar - september 2027 od četrtka\nSource: https://seonet.ljse.si/?doc_id=93344\nTiming: Unknown (all-day; market date: 2027-11-11, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93344",
+      "summary": "KRKG earnings",
+      "ticker": "KRKG",
+      "title": "KRKG earnings",
+      "uid": "ljse-KRKG-2027-11-11-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-11-11",
+      "description": "Objava nerevidiranega poročila o poslovanju Skupine Telekom Slovenije\nSource: https://seonet.ljse.si/?doc_id=93310\nTiming: Unknown (all-day; market date: 2027-11-11, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93310",
+      "summary": "TLSG earnings",
+      "ticker": "TLSG",
+      "title": "TLSG earnings",
+      "uid": "ljse-TLSG-2027-11-11-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-11-18",
+      "description": "Objava nerevidiranega poročila o poslovanju Skupine in\nSource: https://seonet.ljse.si/?doc_id=93377\nTiming: Unknown (all-day; market date: 2027-11-18, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93377",
+      "summary": "LKPG earnings",
+      "ticker": "LKPG",
+      "title": "LKPG earnings",
+      "uid": "ljse-LKPG-2027-11-18-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-11-18",
+      "description": "Četrtek, 8:30 Informacija o devetmesečnem poslovanju v letu 2027 Od četrtka\nSource: https://seonet.ljse.si/?doc_id=93369\nTiming: Unknown (all-day; market date: 2027-11-18, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93369",
+      "summary": "ZVTG earnings",
+      "ticker": "ZVTG",
+      "title": "ZVTG earnings",
+      "uid": "ljse-ZVTG-2027-11-18-earnings@earnings-cal"
+    },
+    {
+      "date": "2027-11-19",
+      "description": "dne , in poročila o poslovanju v prvih devetih mesecih leta 2027, dne .\nSource: https://seonet.ljse.si/?doc_id=93360\nTiming: Unknown (all-day; market date: 2027-11-19, market timezone: Europe/Ljubljana)",
+      "end_date": null,
+      "is_timed": false,
+      "kind": "earnings",
+      "local_time": "All-day",
+      "market": "ljse",
+      "sort_time": "00:00",
+      "source_url": "https://seonet.ljse.si/?doc_id=93360",
+      "summary": "PETG earnings",
+      "ticker": "PETG",
+      "title": "PETG earnings",
+      "uid": "ljse-PETG-2027-11-19-earnings@earnings-cal"
     },
     {
       "date": "2027-12-07",

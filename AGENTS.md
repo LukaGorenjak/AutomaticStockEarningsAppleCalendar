@@ -8,9 +8,9 @@ This file preserves the living architecture description and maintenance rules fo
 
 - **Markets (`src/earnings_cal/markets/` & `registry.py`):**
   - `us` (`USMarket`, `docs/us.ics` + legacy alias `docs/earnings.ics`, `America/New_York`, Finnhub + keyless Yahoo Finance fallback + `manual_events`)
-  - `ljse` (`LJSEMarket`, `docs/ljse.ics`, `Europe/Ljubljana`, curated `ljse_events.yaml` + weekly `seonet` scrape cache + RSS watcher `src/earnings_cal/seonet/`)
+  - `ljse` (`LJSEMarket`, `docs/ljse.ics`, `Europe/Ljubljana`, merges curated `ljse_events.yaml` over weekly `seonet` scrape cache `state/ljse_cache.json` + RSS watcher `src/earnings_cal/seonet/`)
   - `macro` (`MacroMarket`, `docs/macro.ics`, `Europe/Ljubljana`, `data/macro_events.yaml` for `ecb`, `fomc`, `us_cpi`, `ea_hicp` + `--verify-online`)
-  - `eu` (`EUMarket`, `docs/eu.ics`, `Europe/Berlin`, Finnhub + keyless Yahoo Finance fallback + `manual_events`, `optional_when_unconfigured = True`)
+  - `eu` (`EUMarket`, `docs/eu.ics`, `Europe/Berlin`, Finnhub + keyless Yahoo Finance fallback + `manual_events`, `optional_when_unconfigured = True`, default 120-day lookahead)
 - **Core Pipeline (`src/earnings_cal/`):**
   - `models.py`: `Event`, `EventKind`, `EventTiming`, `DateWindow`, `ZoneInfo` local conversion, strict `load_config()` schema validation for `tickers.yaml`.
   - `fetch.py`: `FinnhubProvider`, keyless `YahooFinanceProvider` (`quoteSummary` `calendarEvents`/`earningsHistory`/`earningsTrend`), and `FallbackEarningsProvider`.

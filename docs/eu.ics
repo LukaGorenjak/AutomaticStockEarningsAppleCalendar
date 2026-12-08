@@ -7,4 +7,21 @@ X-WR-CALNAME:Events EU
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:Europe/Ljubljana
+BEGIN:VEVENT
+SUMMARY:RHM.DE earnings (approx. 09:30-16:00 CET)
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+DTSTAMP:20260101T000000Z
+UID:eu-RHM.DE-2026Q4-earnings@earnings-cal
+DESCRIPTION:Fiscal Period: Q4 2026\nEPS Estimate: $16.08\nStatus: Estimate
+ d\nTiming: approx. 09:30-16:00 CET (Europe/Ljubljana) — approx.\, typica
+ l during-market-hours release (09:30-16:00 CET Europe/Berlin\; not a confi
+ rmed exact time)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: RHM.DE earnings (approx. 09:30-16:00 CET)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

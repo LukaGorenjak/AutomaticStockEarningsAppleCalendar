@@ -82,8 +82,8 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--days",
         type=int,
-        default=90,
-        help="Lookahead window in days from today (default: 90)",
+        default=120,
+        help="Lookahead window in days from today (default: 120)",
     )
     parser.add_argument(
         "--mock",
@@ -277,7 +277,7 @@ def _write_workflow_outputs(
 def run(
     config_path: Path = Path("tickers.yaml"),
     output_path: Path | None = None,
-    days: int = 90,
+    days: int = 120,
     provider: EarningsProvider | None = None,
     today: date | None = None,
     now: datetime | None = None,
@@ -340,6 +340,9 @@ def run(
     thresholds = config.thresholds
 
     # Optional SEOnet scrape when `--scrape-ljse` is requested
+    resolved_ljse_cache = (
+        ljse_cache_path if ljse_cache_path.is_absolute() else config.config_dir / ljse_cache_path
+    )
     seonet_succeeded: bool | None = None
     seonet_errors: list[str] = []
     if scrape_ljse and config.tickers_ljse:
@@ -351,9 +354,9 @@ def run(
             )
             if scraped:
                 scraped_tickers = {ev.ticker for ev in scraped}
-                existing_cached = load_ljse_cache(ljse_cache_path, allowed_tickers=config.tickers_ljse)
+                existing_cached = load_ljse_cache(resolved_ljse_cache, allowed_tickers=config.tickers_ljse)
                 preserved = [ev for ev in existing_cached if ev.ticker not in scraped_tickers]
-                save_ljse_cache(preserved + scraped, ljse_cache_path)
+                save_ljse_cache(preserved + scraped, resolved_ljse_cache)
                 seonet_succeeded = True
             else:
                 seonet_succeeded = False
@@ -366,6 +369,8 @@ def run(
         config=config,
         provider=provider,
         use_mock=use_mock,
+        ljse_cache_path=ljse_cache_path,
+        ljse_days=ljse_days,
     )
     active_markets = [
         m

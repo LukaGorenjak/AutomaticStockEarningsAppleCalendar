@@ -1,8 +1,9 @@
-"""Ljubljana Stock Exchange (`ljse`) market implementation backed by `ljse_events.yaml`."""
+"""Ljubljana Stock Exchange (`ljse`) market implementation backed by `ljse_events.yaml` and `state/ljse_cache.json`."""
 
 from __future__ import annotations
 
 import logging
+from datetime import timedelta
 from pathlib import Path
 from typing import Any
 
@@ -18,6 +19,7 @@ from earnings_cal.models import (
     _parse_amount_per_share,
     parse_date_value,
 )
+from earnings_cal.seonet.ljse import DEFAULT_LJSE_CACHE_PATH, load_ljse_cache
 
 logger = logging.getLogger(__name__)
 
@@ -226,8 +228,53 @@ def load_ljse_events_yaml(
     return merge_events(filtered_events)
 
 
+def load_ljse_cache_events(
+    path: Path | str = DEFAULT_LJSE_CACHE_PATH,
+    allowed_tickers: list[str] | set[str] | None = None,
+    window: DateWindow | None = None,
+) -> list[Event]:
+    """Load scraped SEOnet earnings events from `state/ljse_cache.json` as `ljse` `Event` objects."""
+    cache_path = Path(path)
+    if not cache_path.exists():
+        return []
+
+    cached_raw = load_ljse_cache(cache_path, allowed_tickers=allowed_tickers)
+    events: list[Event] = []
+    for item in cached_raw:
+        if window is not None and not window.contains(item.date):
+            continue
+
+        raw_note = (item.note or "").strip()
+        description: str | None = None
+        source_url: str | None = None
+        if raw_note and " | Source: " in raw_note:
+            desc_part, url_part = raw_note.rsplit(" | Source: ", 1)
+            candidate_url = url_part.strip()
+            if candidate_url.startswith(("http://", "https://")):
+                description = desc_part.strip() or None
+                source_url = candidate_url
+            else:
+                description = raw_note
+        elif raw_note:
+            description = raw_note
+
+        events.append(
+            Event(
+                market="ljse",
+                ticker=item.ticker,
+                date=item.date,
+                kind=EventKind.EARNINGS,
+                description=description,
+                source_url=source_url,
+                market_timezone=LJSEMarket.timezone,
+            )
+        )
+
+    return merge_events(events)
+
+
 class LJSEMarket(Market):
-    """Ljubljana Stock Exchange market (`docs/ljse.ics`) sourced from `ljse_events.yaml`."""
+    """Ljubljana Stock Exchange market (`docs/ljse.ics`) sourced from `ljse_events.yaml` and `state/ljse_cache.json`."""
 
     id = "ljse"
     display_name = "Ljubljana Stock Exchange"
@@ -249,31 +296,69 @@ class LJSEMarket(Market):
             return in_config_dir
         return DEFAULT_LJSE_EVENTS_FILE
 
+    def _resolve_cache_file(self) -> Path | None:
+        if "cache_file" in self.config:
+            configured = self.config.get("cache_file")
+            if not configured:
+                return None
+            candidate = Path(configured)
+            return candidate if candidate.is_absolute() else self.config_dir / candidate
+
+        opt_cache = self.options.get("ljse_cache_path")
+        if opt_cache is not None:
+            candidate = Path(opt_cache)
+            return candidate if candidate.is_absolute() else self.config_dir / candidate
+
+        return self.config_dir / DEFAULT_LJSE_CACHE_PATH
+
     def _get_tickers(self) -> list[str]:
         raw_tickers = self.config.get("tickers") or []
         return [str(t).strip().upper() for t in raw_tickers if t and str(t).strip()]
 
     def effective_window(self, window: DateWindow) -> DateWindow:
         """Use at least a 365-day lookahead for LJSE annual financial calendars."""
+        lookahead_days = int(self.options.get("ljse_days") or 365)
         return DateWindow(
             start=window.start,
-            end=max(window.end, window.start.replace(year=window.start.year + 1)),
+            end=max(window.end, window.start + timedelta(days=lookahead_days)),
         )
 
     def fetch_events(self, window: DateWindow) -> list[Event]:
-        """Fetch LJSE events from `ljse_events.yaml` filtered to watchlist and window."""
+        """Fetch LJSE events by merging `state/ljse_cache.json` with curated `ljse_events.yaml`."""
         events_file = self._resolve_events_file()
+        cache_file = self._resolve_cache_file()
         tickers = self._get_tickers()
-
         effective_window = self.effective_window(window)
-        events = load_ljse_events_yaml(
-            path=events_file,
-            allowed_tickers=tickers or None,
-            window=effective_window,
-        )
+
+        has_yaml = events_file.exists()
+        has_cache = cache_file is not None and cache_file.exists()
+        if not has_yaml and not has_cache:
+            raise ProviderError(f"LJSE events file not found: {events_file}")
+
+        yaml_events: list[Event] = []
+        if has_yaml:
+            yaml_events = load_ljse_events_yaml(
+                path=events_file,
+                allowed_tickers=tickers or None,
+                window=effective_window,
+            )
+
+        cached_events: list[Event] = []
+        if has_cache and cache_file is not None:
+            try:
+                cached_events = load_ljse_cache_events(
+                    path=cache_file,
+                    allowed_tickers=tickers or None,
+                    window=effective_window,
+                )
+            except Exception as exc:
+                logger.warning("Failed to load LJSE cache from %s: %s", cache_file, exc)
+
+        # Curated `ljse_events.yaml` entries override scraped cache entries with the same UID.
+        events = merge_events(cached_events, yaml_events)
         if not events:
             raise ProviderError(
-                f"No LJSE events found in {events_file} between "
+                f"No LJSE events found in {events_file} (or {cache_file}) between "
                 f"{effective_window.start.isoformat()} and {effective_window.end.isoformat()}."
             )
         return events

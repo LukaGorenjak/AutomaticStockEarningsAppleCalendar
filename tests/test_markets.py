@@ -326,3 +326,157 @@ ljse:
     vevents = [c for c in ljse_cal.walk() if c.name == "VEVENT"]
     assert len(vevents) == 1
     assert str(vevents[0].get("uid")) == "ljse-KRKG-2026-11-12-earnings@earnings-cal"
+
+
+def test_ljse_market_merges_scraped_cache_with_curated_yaml_precedence(tmp_path: Path) -> None:
+    """LJSEMarket loads state/ljse_cache.json alongside ljse_events.yaml, with curated YAML overriding same-UID cache rows."""
+    ljse_yaml = tmp_path / "ljse_events.yaml"
+    ljse_yaml.write_text(
+        """
+ljse_events:
+  - ticker: KRKG
+    date: "2027-03-11"
+    kind: earnings
+    time: "08:15"
+    title: "KRKG 2026 Unaudited Financial Statements"
+    description: "Curated KRKG entry"
+    source_url: "https://seonet.ljse.si/?doc_id=92042"
+""",
+        encoding="utf-8",
+    )
+
+    cache_path = tmp_path / "state" / "ljse_cache.json"
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    cache_path.write_text(
+        """{
+  "events": [
+    {
+      "date": "2027-01-12",
+      "note": "Objava preliminarnih rezultatov | Source: https://seonet.ljse.si/?doc_id=93377",
+      "ticker": "LKPG"
+    },
+    {
+      "date": "2027-03-11",
+      "note": "Raw scraped duplicate KRKG note | Source: https://seonet.ljse.si/?doc_id=93344",
+      "ticker": "KRKG"
+    },
+    {
+      "date": "2027-02-10",
+      "note": "Unwatched issuer | Source: https://seonet.ljse.si/?doc_id=99999",
+      "ticker": "OTHER"
+    }
+  ]
+}
+""",
+        encoding="utf-8",
+    )
+
+    config_path = tmp_path / "tickers.yaml"
+    config_path.write_text(
+        f"""
+us:
+  tickers:
+    - MSFT
+ljse:
+  tickers:
+    - KRKG
+    - LKPG
+  events_file: "{ljse_yaml.name}"
+""",
+        encoding="utf-8",
+    )
+
+    docs_dir = tmp_path / "docs"
+    rc = run(
+        config_path=config_path,
+        output_dir=docs_dir,
+        today=date(2026, 12, 8),
+        use_mock=True,
+    )
+    assert rc == 0
+
+    ljse_cal = Calendar.from_ical((docs_dir / "ljse.ics").read_bytes())
+    vevents = {str(v.get("uid")): v for v in ljse_cal.walk() if v.name == "VEVENT"}
+    assert set(vevents.keys()) == {
+        "ljse-LKPG-2027-01-12-earnings@earnings-cal",
+        "ljse-KRKG-2027-03-11-earnings@earnings-cal",
+    }
+
+    # Scraped LKPG event flows through with extracted URL and description
+    lkpg = vevents["ljse-LKPG-2027-01-12-earnings@earnings-cal"]
+    assert str(lkpg.get("url")) == "https://seonet.ljse.si/?doc_id=93377"
+    assert "Objava preliminarnih rezultatov" in str(lkpg.get("description"))
+
+    # Curated KRKG event wins over raw scraped cache entry on the same UID
+    krkg = vevents["ljse-KRKG-2027-03-11-earnings@earnings-cal"]
+    assert str(krkg.get("summary")) == "KRKG 2026 Unaudited Financial Statements"
+    assert "Curated KRKG entry" in str(krkg.get("description"))
+    assert str(krkg.get("url")) == "https://seonet.ljse.si/?doc_id=92042"
+
+
+def test_default_lookahead_120_days_includes_eu_event_beyond_90_days(tmp_path: Path) -> None:
+    """Default 120-day lookahead captures events like RHM.DE sitting 92 days ahead."""
+    from earnings_cal.main import parse_args
+
+    assert parse_args([]).days == 120
+
+    ljse_yaml = tmp_path / "ljse_events.yaml"
+    ljse_yaml.write_text(
+        """
+ljse_events:
+  - ticker: KRKG
+    date: "2027-01-28"
+    kind: earnings
+    source_url: "https://seonet.ljse.si/?doc_id=92042"
+""",
+        encoding="utf-8",
+    )
+    config_path = tmp_path / "tickers.yaml"
+    config_path.write_text(
+        f"""
+us:
+  tickers: []
+  manual_events:
+    - ticker: MSFT
+      date: "2027-01-27"
+ljse:
+  tickers: [KRKG]
+  events_file: "{ljse_yaml.name}"
+eu:
+  tickers: [RHM.DE]
+  manual_events: []
+""",
+        encoding="utf-8",
+    )
+
+    ok_session = MagicMock(spec=requests.Session)
+    ok_session.get.return_value = _mock_finnhub_response(
+        200,
+        {
+            "earningsCalendar": [
+                {
+                    "symbol": "RHM.DE",
+                    "date": "2027-03-10",
+                    "hour": "bmo",
+                    "quarter": 4,
+                    "year": 2026,
+                }
+            ]
+        },
+    )
+    provider = FinnhubProvider(api_key="test-key", session=ok_session)
+
+    docs_dir = tmp_path / "docs"
+    rc = run(
+        config_path=config_path,
+        output_dir=docs_dir,
+        provider=provider,
+        today=date(2026, 12, 8),
+    )
+    assert rc == 0
+
+    eu_cal = Calendar.from_ical((docs_dir / "eu.ics").read_bytes())
+    eu_vevents = [v for v in eu_cal.walk() if v.name == "VEVENT"]
+    assert len(eu_vevents) == 1
+    assert str(eu_vevents[0].get("uid")) == "eu-RHM.DE-2026Q4-earnings@earnings-cal"
+    assert eu_vevents[0].decoded("dtstart") == date(2027, 3, 10)
