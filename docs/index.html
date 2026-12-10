@@ -185,12 +185,12 @@
     <p class="subtitle">Subscribe in Apple Calendar (macOS / iOS) via <code>webcal://</code>. All event times are shown in <code>Europe/Ljubljana</code>.</p>
     <!-- (5) Data Health Bar from docs/status.json -->
     <div class="health-bar" id="health-bar">
-      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-09)</span></div>
+      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-10)</span></div>
       <div class="health-pill health-ok" data-source="seonet" title="Source healthy"><span class="health-dot"></span><strong>Source: SEONET</strong> <span class="health-meta">(OK · last update: 2026-12-07)</span></div>
-      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 1 upcoming · last update: 2026-12-09)</span></div>
-      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 42 upcoming · last update: 2026-12-09)</span></div>
-      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 34 upcoming · last update: 2026-12-09)</span></div>
-      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-09)</span></div>
+      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 1 upcoming · last update: 2026-12-10)</span></div>
+      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 42 upcoming · last update: 2026-12-10)</span></div>
+      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 35 upcoming · last update: 2026-12-10)</span></div>
+      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-10)</span></div>
     </div>
   </header>
 
@@ -271,14 +271,6 @@
           </tr>
         </thead>
         <tbody id="upcoming-tbody">
-          <tr data-market="macro" data-kind="central_bank_meeting" data-date="2026-12-08" data-ticker="FOMC">
-            <td><code>2026-12-08</code> <small>&rarr; 2026-12-09</small></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>FOMC</strong></td>
-            <td><span class="badge badge-kind">central_bank_meeting</span></td>
-            <td><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">FOMC decision</a></td>
-            <td><code>All-day (decision: 2026-12-09 20:00 CET (Europe)</code></td>
-          </tr>
           <tr data-market="macro" data-kind="inflation_release" data-date="2026-12-10" data-ticker="US_CPI">
             <td><code>2026-12-10</code></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -943,6 +935,14 @@
             <td><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">FOMC decision</a></td>
             <td><code>All-day (decision: 2027-12-08 20:00 CET (Europe)</code></td>
           </tr>
+          <tr data-market="macro" data-kind="inflation_release" data-date="2027-12-10" data-ticker="US_CPI">
+            <td><code>2027-12-10</code></td>
+            <td><span class="badge badge-market">macro</span></td>
+            <td><strong>US_CPI</strong></td>
+            <td><span class="badge badge-kind">inflation_release</span></td>
+            <td><a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener">US CPI</a></td>
+            <td><code>14:30 CET</code></td>
+          </tr>
         </tbody>
       </table>
     </div>
@@ -963,6 +963,20 @@
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td><code>2026-12-10</code></td>
+            <td><span class="badge badge-market">macro</span></td>
+            <td><strong>US_CPI</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-12-10</code> (US CPI)</td>
+          </tr>
+          <tr>
+            <td><code>2026-12-10</code></td>
+            <td><span class="badge badge-market">us</span></td>
+            <td><strong>TTWO</strong></td>
+            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
+            <td>Updated on <code>2027-02-09</code> [description] (TTWO earnings (approx. after 22:00 CET))</td>
+          </tr>
           <tr>
             <td><code>2026-12-09</code></td>
             <td><span class="badge badge-market">us</span></td>
@@ -1299,20 +1313,6 @@
             <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
             <td>Updated on <code>2027-01-27</code> [description] (MSFT earnings (approx. after 22:00 CET))</td>
           </tr>
-          <tr>
-            <td><code>2026-12-02</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>MCD</strong></td>
-            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
-            <td>Updated on <code>2027-02-11</code> [description] (MCD earnings (approx. before 15:30 CET))</td>
-          </tr>
-          <tr>
-            <td><code>2026-12-02</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>IREN</strong></td>
-            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
-            <td>Updated on <code>2027-02-04</code> [description] (IREN earnings (approx. after 22:00 CET))</td>
-          </tr>
         </tbody>
       </table>
     </div>
@@ -1484,6 +1484,32 @@
     }
   ],
   "recent_changes": [
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "macro",
+      "new_date": "2027-12-10",
+      "new_summary": "US CPI",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "0200d67ce84935c4",
+      "run_date": "2026-12-10",
+      "ticker": "US_CPI",
+      "uid": "macro-US_CPI-2027-12-10-inflation_release@earnings-cal"
+    },
+    {
+      "change_type": "details_changed",
+      "details": "description",
+      "market": "us",
+      "new_date": "2027-02-09",
+      "new_summary": "TTWO earnings (approx. after 22:00 CET)",
+      "old_date": "2027-02-09",
+      "old_summary": "TTWO earnings (approx. after 22:00 CET)",
+      "record_id": "83bd50076c733b20",
+      "run_date": "2026-12-10",
+      "ticker": "TTWO",
+      "uid": "us-TTWO-2026Q4-earnings@earnings-cal"
+    },
     {
       "change_type": "details_changed",
       "details": "description",
@@ -2107,32 +2133,6 @@
       "run_date": "2026-12-02",
       "ticker": "MSFT",
       "uid": "us-MSFT-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "details_changed",
-      "details": "description",
-      "market": "us",
-      "new_date": "2027-02-11",
-      "new_summary": "MCD earnings (approx. before 15:30 CET)",
-      "old_date": "2027-02-11",
-      "old_summary": "MCD earnings (approx. before 15:30 CET)",
-      "record_id": "6c7b0175ffd79587",
-      "run_date": "2026-12-02",
-      "ticker": "MCD",
-      "uid": "us-MCD-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "details_changed",
-      "details": "description",
-      "market": "us",
-      "new_date": "2027-02-04",
-      "new_summary": "IREN earnings (approx. after 22:00 CET)",
-      "old_date": "2027-02-04",
-      "old_summary": "IREN earnings (approx. after 22:00 CET)",
-      "record_id": "1106a93405d0614d",
-      "run_date": "2026-12-02",
-      "ticker": "IREN",
-      "uid": "us-IREN-2026Q4-earnings@earnings-cal"
     }
   ],
   "results": [
@@ -2239,7 +2239,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-09",
+        "last_success_date": "2026-12-10",
         "max_age_days": 3,
         "min_upcoming_events": 0,
         "stale": false,
@@ -2249,7 +2249,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-09",
+        "last_success_date": "2026-12-10",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2259,17 +2259,17 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-09",
+        "last_success_date": "2026-12-10",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
-        "upcoming_events": 34
+        "upcoming_events": 35
       },
       "us": {
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-09",
+        "last_success_date": "2026-12-10",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2281,12 +2281,12 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-09",
+        "last_success_date": "2026-12-10",
         "max_age_days": 3,
         "stale": false
       },
       "seonet": {
-        "age_days": 1,
+        "age_days": 3,
         "errors": [],
         "healthy": true,
         "last_success_date": "2026-12-07",
@@ -2296,21 +2296,6 @@
     }
   },
   "upcoming_events": [
-    {
-      "date": "2026-12-08",
-      "description": "Federal Reserve FOMC two-day monetary policy meeting with Summary of Economic Projections (Dec 8-9, 2026). Decision Day: 2026-12-09.\nMeeting Dates: 2026-12-08 to 2026-12-09\nDecision Day: 2026-12-09\nSource: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\nDecision Release Time: 2026-12-09 20:00 CET (Europe/Ljubljana) / 2026-12-09 14:00 EST (America/New_York)",
-      "end_date": "2026-12-09",
-      "is_timed": false,
-      "kind": "central_bank_meeting",
-      "local_time": "All-day (decision: 2026-12-09 20:00 CET (Europe)",
-      "market": "macro",
-      "sort_time": "00:00",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "summary": "FOMC decision",
-      "ticker": "FOMC",
-      "title": "FOMC decision",
-      "uid": "macro-FOMC-2026-12-08-central_bank_meeting@earnings-cal"
-    },
     {
       "date": "2026-12-10",
       "description": "U.S. BLS Consumer Price Index release (Reference Month: November 2026).\nTime: 08:30\nSource: https://www.bls.gov/schedule/news_release/cpi.htm\nLocal Time: 2026-12-10 14:30 CET (Europe/Ljubljana)\nMarket Time: 2026-12-10 08:30 EST (America/New_York)",
@@ -2568,7 +2553,7 @@
     },
     {
       "date": "2027-02-09",
-      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $5.05\nStatus: Estimated\nTiming: approx. after 22:00 CET (Europe/Ljubljana) — approx., typical after-close release (after 16:00 EST America/New_York; not a confirmed exact time)",
+      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $5.15\nStatus: Estimated\nTiming: approx. after 22:00 CET (Europe/Ljubljana) — approx., typical after-close release (after 16:00 EST America/New_York; not a confirmed exact time)",
       "end_date": null,
       "is_timed": false,
       "kind": "earnings",
@@ -3555,6 +3540,21 @@
       "ticker": "FOMC",
       "title": "FOMC decision",
       "uid": "macro-FOMC-2027-12-07-central_bank_meeting@earnings-cal"
+    },
+    {
+      "date": "2027-12-10",
+      "description": "U.S. BLS Consumer Price Index release (Reference Month: November 2027).\nTime: 08:30\nSource: https://www.bls.gov/schedule/news_release/cpi.htm\nLocal Time: 2027-12-10 14:30 CET (Europe/Ljubljana)\nMarket Time: 2027-12-10 08:30 EST (America/New_York)",
+      "end_date": null,
+      "is_timed": true,
+      "kind": "inflation_release",
+      "local_time": "14:30 CET",
+      "market": "macro",
+      "sort_time": "14:30",
+      "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "summary": "US CPI",
+      "ticker": "US_CPI",
+      "title": "US CPI",
+      "uid": "macro-US_CPI-2027-12-10-inflation_release@earnings-cal"
     }
   ]
 }
