@@ -8,24 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VEVENT
-SUMMARY:US CPI
-DTSTART;TZID=Europe/Ljubljana:20261210T143000
-DTEND;TZID=Europe/Ljubljana:20261210T153000
-DTSTAMP:20260101T000000Z
-UID:macro-US_CPI-2026-12-10-inflation_release@earnings-cal
-DESCRIPTION:U.S. BLS Consumer Price Index release (Reference Month: Novemb
- er 2026).\nTime: 08:30\nSource: https://www.bls.gov/schedule/news_release/
- cpi.htm\nLocal Time: 2026-12-10 14:30 CET (Europe/Ljubljana)\nMarket Time:
-  2026-12-10 08:30 EST (America/New_York)
-TRANSP:TRANSPARENT
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: US CPI
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ECB decision
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261218

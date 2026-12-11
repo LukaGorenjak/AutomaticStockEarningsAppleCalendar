@@ -185,12 +185,12 @@
     <p class="subtitle">Subscribe in Apple Calendar (macOS / iOS) via <code>webcal://</code>. All event times are shown in <code>Europe/Ljubljana</code>.</p>
     <!-- (5) Data Health Bar from docs/status.json -->
     <div class="health-bar" id="health-bar">
-      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-10)</span></div>
+      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-11)</span></div>
       <div class="health-pill health-ok" data-source="seonet" title="Source healthy"><span class="health-dot"></span><strong>Source: SEONET</strong> <span class="health-meta">(OK · last update: 2026-12-07)</span></div>
-      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 1 upcoming · last update: 2026-12-10)</span></div>
-      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 42 upcoming · last update: 2026-12-10)</span></div>
-      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 35 upcoming · last update: 2026-12-10)</span></div>
-      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-10)</span></div>
+      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 1 upcoming · last update: 2026-12-11)</span></div>
+      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 42 upcoming · last update: 2026-12-11)</span></div>
+      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 34 upcoming · last update: 2026-12-11)</span></div>
+      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-11)</span></div>
     </div>
   </header>
 
@@ -244,7 +244,7 @@
 
   <!-- (2) Upcoming Events Table (Sortable & Filterable by Market and Kind) -->
   <section class="card" id="section-upcoming">
-    <h2>2. Upcoming Events (<span id="upcoming-count">84</span>)</h2>
+    <h2>2. Upcoming Events (<span id="upcoming-count">83</span>)</h2>
     <div class="controls">
       <label for="filter-market">Market:</label>
       <select id="filter-market">
@@ -271,14 +271,6 @@
           </tr>
         </thead>
         <tbody id="upcoming-tbody">
-          <tr data-market="macro" data-kind="inflation_release" data-date="2026-12-10" data-ticker="US_CPI">
-            <td><code>2026-12-10</code></td>
-            <td><span class="badge badge-market">macro</span></td>
-            <td><strong>US_CPI</strong></td>
-            <td><span class="badge badge-kind">inflation_release</span></td>
-            <td><a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener">US CPI</a></td>
-            <td><code>14:30 CET</code></td>
-          </tr>
           <tr data-market="ljse" data-kind="agm" data-date="2026-12-14" data-ticker="NLBR">
             <td><code>2026-12-14</code></td>
             <td><span class="badge badge-market">ljse</span></td>
@@ -964,6 +956,13 @@
         </thead>
         <tbody>
           <tr>
+            <td><code>2026-12-11</code></td>
+            <td><span class="badge badge-market">us</span></td>
+            <td><strong>NVO</strong></td>
+            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
+            <td>Updated on <code>2027-02-03</code> [description] (NVO earnings (approx. before 15:30 CET))</td>
+          </tr>
+          <tr>
             <td><code>2026-12-10</code></td>
             <td><span class="badge badge-market">macro</span></td>
             <td><strong>US_CPI</strong></td>
@@ -1306,13 +1305,6 @@
             <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
             <td>Updated on <code>2027-02-03</code> [description] (NVO earnings (approx. before 15:30 CET))</td>
           </tr>
-          <tr>
-            <td><code>2026-12-02</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>MSFT</strong></td>
-            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
-            <td>Updated on <code>2027-01-27</code> [description] (MSFT earnings (approx. after 22:00 CET))</td>
-          </tr>
         </tbody>
       </table>
     </div>
@@ -1484,6 +1476,19 @@
     }
   ],
   "recent_changes": [
+    {
+      "change_type": "details_changed",
+      "details": "description",
+      "market": "us",
+      "new_date": "2027-02-03",
+      "new_summary": "NVO earnings (approx. before 15:30 CET)",
+      "old_date": "2027-02-03",
+      "old_summary": "NVO earnings (approx. before 15:30 CET)",
+      "record_id": "d56244db576e9881",
+      "run_date": "2026-12-11",
+      "ticker": "NVO",
+      "uid": "us-NVO-2026Q4-earnings@earnings-cal"
+    },
     {
       "change_type": "added",
       "details": null,
@@ -2120,19 +2125,6 @@
       "run_date": "2026-12-02",
       "ticker": "NVO",
       "uid": "us-NVO-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "details_changed",
-      "details": "description",
-      "market": "us",
-      "new_date": "2027-01-27",
-      "new_summary": "MSFT earnings (approx. after 22:00 CET)",
-      "old_date": "2027-01-27",
-      "old_summary": "MSFT earnings (approx. after 22:00 CET)",
-      "record_id": "9218acf6e9803089",
-      "run_date": "2026-12-02",
-      "ticker": "MSFT",
-      "uid": "us-MSFT-2026Q4-earnings@earnings-cal"
     }
   ],
   "results": [
@@ -2239,7 +2231,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-10",
+        "last_success_date": "2026-12-11",
         "max_age_days": 3,
         "min_upcoming_events": 0,
         "stale": false,
@@ -2249,7 +2241,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-10",
+        "last_success_date": "2026-12-11",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2259,17 +2251,17 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-10",
+        "last_success_date": "2026-12-11",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
-        "upcoming_events": 35
+        "upcoming_events": 34
       },
       "us": {
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-10",
+        "last_success_date": "2026-12-11",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2281,12 +2273,12 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-10",
+        "last_success_date": "2026-12-11",
         "max_age_days": 3,
         "stale": false
       },
       "seonet": {
-        "age_days": 3,
+        "age_days": 4,
         "errors": [],
         "healthy": true,
         "last_success_date": "2026-12-07",
@@ -2296,21 +2288,6 @@
     }
   },
   "upcoming_events": [
-    {
-      "date": "2026-12-10",
-      "description": "U.S. BLS Consumer Price Index release (Reference Month: November 2026).\nTime: 08:30\nSource: https://www.bls.gov/schedule/news_release/cpi.htm\nLocal Time: 2026-12-10 14:30 CET (Europe/Ljubljana)\nMarket Time: 2026-12-10 08:30 EST (America/New_York)",
-      "end_date": null,
-      "is_timed": true,
-      "kind": "inflation_release",
-      "local_time": "14:30 CET",
-      "market": "macro",
-      "sort_time": "14:30",
-      "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "summary": "US CPI",
-      "ticker": "US_CPI",
-      "title": "US CPI",
-      "uid": "macro-US_CPI-2026-12-10-inflation_release@earnings-cal"
-    },
     {
       "date": "2026-12-14",
       "description": "Sklic skupščine delničarjev NLB, d. d., Ljubljana (predlog 2. tranše dividende)\nTime: 11:00\nSource: https://seonet.ljse.si/?doc_id=93272\nLocal Time: 2026-12-14 11:00 CET (Europe/Ljubljana)\nMarket Time: 2026-12-14 11:00 CET (Europe/Ljubljana)",
@@ -2523,7 +2500,7 @@
     },
     {
       "date": "2027-02-03",
-      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $4.91\nStatus: Confirmed\nTiming: approx. before 15:30 CET (Europe/Ljubljana) — approx., typical pre-market release (before 09:30 EST America/New_York; not a confirmed exact time)",
+      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $4.90\nStatus: Confirmed\nTiming: approx. before 15:30 CET (Europe/Ljubljana) — approx., typical pre-market release (before 09:30 EST America/New_York; not a confirmed exact time)",
       "end_date": null,
       "is_timed": false,
       "kind": "earnings",
