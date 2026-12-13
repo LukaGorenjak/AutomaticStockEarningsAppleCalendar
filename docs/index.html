@@ -185,12 +185,12 @@
     <p class="subtitle">Subscribe in Apple Calendar (macOS / iOS) via <code>webcal://</code>. All event times are shown in <code>Europe/Ljubljana</code>.</p>
     <!-- (5) Data Health Bar from docs/status.json -->
     <div class="health-bar" id="health-bar">
-      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-12)</span></div>
+      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-13)</span></div>
       <div class="health-pill health-ok" data-source="seonet" title="Source healthy"><span class="health-dot"></span><strong>Source: SEONET</strong> <span class="health-meta">(OK · last update: 2026-12-07)</span></div>
-      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 1 upcoming · last update: 2026-12-12)</span></div>
-      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 42 upcoming · last update: 2026-12-12)</span></div>
-      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 34 upcoming · last update: 2026-12-12)</span></div>
-      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-12)</span></div>
+      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 1 upcoming · last update: 2026-12-13)</span></div>
+      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 42 upcoming · last update: 2026-12-13)</span></div>
+      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 34 upcoming · last update: 2026-12-13)</span></div>
+      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-13)</span></div>
     </div>
   </header>
 
@@ -956,6 +956,13 @@
         </thead>
         <tbody>
           <tr>
+            <td><code>2026-12-13</code></td>
+            <td><span class="badge badge-market">us</span></td>
+            <td><strong>NVO</strong></td>
+            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
+            <td>Updated on <code>2027-02-03</code> [description] (NVO earnings (approx. before 15:30 CET))</td>
+          </tr>
+          <tr>
             <td><code>2026-12-11</code></td>
             <td><span class="badge badge-market">us</span></td>
             <td><strong>NVO</strong></td>
@@ -1298,13 +1305,6 @@
             <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
             <td>Updated on <code>2027-02-09</code> [description] (TTWO earnings (approx. after 22:00 CET))</td>
           </tr>
-          <tr>
-            <td><code>2026-12-02</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>NVO</strong></td>
-            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
-            <td>Updated on <code>2027-02-03</code> [description] (NVO earnings (approx. before 15:30 CET))</td>
-          </tr>
         </tbody>
       </table>
     </div>
@@ -1476,6 +1476,19 @@
     }
   ],
   "recent_changes": [
+    {
+      "change_type": "details_changed",
+      "details": "description",
+      "market": "us",
+      "new_date": "2027-02-03",
+      "new_summary": "NVO earnings (approx. before 15:30 CET)",
+      "old_date": "2027-02-03",
+      "old_summary": "NVO earnings (approx. before 15:30 CET)",
+      "record_id": "55f9dffa46761e2f",
+      "run_date": "2026-12-13",
+      "ticker": "NVO",
+      "uid": "us-NVO-2026Q4-earnings@earnings-cal"
+    },
     {
       "change_type": "details_changed",
       "details": "description",
@@ -2112,19 +2125,6 @@
       "run_date": "2026-12-02",
       "ticker": "TTWO",
       "uid": "us-TTWO-2026Q3-earnings@earnings-cal"
-    },
-    {
-      "change_type": "details_changed",
-      "details": "description",
-      "market": "us",
-      "new_date": "2027-02-03",
-      "new_summary": "NVO earnings (approx. before 15:30 CET)",
-      "old_date": "2027-02-03",
-      "old_summary": "NVO earnings (approx. before 15:30 CET)",
-      "record_id": "dc2363ad6fc76027",
-      "run_date": "2026-12-02",
-      "ticker": "NVO",
-      "uid": "us-NVO-2026Q4-earnings@earnings-cal"
     }
   ],
   "results": [
@@ -2231,7 +2231,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "max_age_days": 3,
         "min_upcoming_events": 0,
         "stale": false,
@@ -2241,7 +2241,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2251,7 +2251,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2261,7 +2261,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2273,12 +2273,12 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "max_age_days": 3,
         "stale": false
       },
       "seonet": {
-        "age_days": 5,
+        "age_days": 6,
         "errors": [],
         "healthy": true,
         "last_success_date": "2026-12-07",
@@ -2500,7 +2500,7 @@
     },
     {
       "date": "2027-02-03",
-      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $4.90\nStatus: Confirmed\nTiming: approx. before 15:30 CET (Europe/Ljubljana) — approx., typical pre-market release (before 09:30 EST America/New_York; not a confirmed exact time)",
+      "description": "Fiscal Period: Q4 2026\nEPS Estimate: $4.91\nStatus: Confirmed\nTiming: approx. before 15:30 CET (Europe/Ljubljana) — approx., typical pre-market release (before 09:30 EST America/New_York; not a confirmed exact time)",
       "end_date": null,
       "is_timed": false,
       "kind": "earnings",
