@@ -185,12 +185,12 @@
     <p class="subtitle">Subscribe in Apple Calendar (macOS / iOS) via <code>webcal://</code>. All event times are shown in <code>Europe/Ljubljana</code>.</p>
     <!-- (5) Data Health Bar from docs/status.json -->
     <div class="health-bar" id="health-bar">
-      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-14)</span></div>
-      <div class="health-pill health-ok" data-source="seonet" title="Source healthy"><span class="health-dot"></span><strong>Source: SEONET</strong> <span class="health-meta">(OK · last update: 2026-12-07)</span></div>
-      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 1 upcoming · last update: 2026-12-14)</span></div>
-      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 42 upcoming · last update: 2026-12-14)</span></div>
-      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 34 upcoming · last update: 2026-12-14)</span></div>
-      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-14)</span></div>
+      <div class="health-pill health-ok" data-source="api" title="Source healthy"><span class="health-dot"></span><strong>Source: API</strong> <span class="health-meta">(OK · last update: 2026-12-15)</span></div>
+      <div class="health-pill health-ok" data-source="seonet" title="Source healthy"><span class="health-dot"></span><strong>Source: SEONET</strong> <span class="health-meta">(OK · last update: 2026-12-15)</span></div>
+      <div class="health-pill health-ok" data-market-health="eu" title="Market feed healthy"><span class="health-dot"></span><strong>Market: EU</strong> <span class="health-meta">(OK · 1 upcoming · last update: 2026-12-15)</span></div>
+      <div class="health-pill health-ok" data-market-health="ljse" title="Market feed healthy"><span class="health-dot"></span><strong>Market: LJSE</strong> <span class="health-meta">(OK · 41 upcoming · last update: 2026-12-15)</span></div>
+      <div class="health-pill health-ok" data-market-health="macro" title="Market feed healthy"><span class="health-dot"></span><strong>Market: MACRO</strong> <span class="health-meta">(OK · 35 upcoming · last update: 2026-12-15)</span></div>
+      <div class="health-pill health-ok" data-market-health="us" title="Market feed healthy"><span class="health-dot"></span><strong>Market: US</strong> <span class="health-meta">(OK · 6 upcoming · last update: 2026-12-15)</span></div>
     </div>
   </header>
 
@@ -271,14 +271,6 @@
           </tr>
         </thead>
         <tbody id="upcoming-tbody">
-          <tr data-market="ljse" data-kind="agm" data-date="2026-12-14" data-ticker="NLBR">
-            <td><code>2026-12-14</code></td>
-            <td><span class="badge badge-market">ljse</span></td>
-            <td><strong>NLBR</strong></td>
-            <td><span class="badge badge-kind">agm</span></td>
-            <td><a href="https://seonet.ljse.si/?doc_id=93272" target="_blank" rel="noopener">NLBR General Meeting of Shareholders</a></td>
-            <td><code>11:00 CET</code></td>
-          </tr>
           <tr data-market="macro" data-kind="central_bank_meeting" data-date="2026-12-16" data-ticker="ECB">
             <td><code>2026-12-16</code> <small>&rarr; 2026-12-17</small></td>
             <td><span class="badge badge-market">macro</span></td>
@@ -935,6 +927,14 @@
             <td><a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener">US CPI</a></td>
             <td><code>14:30 CET</code></td>
           </tr>
+          <tr data-market="macro" data-kind="central_bank_meeting" data-date="2027-12-15" data-ticker="ECB">
+            <td><code>2027-12-15</code> <small>&rarr; 2027-12-16</small></td>
+            <td><span class="badge badge-market">macro</span></td>
+            <td><strong>ECB</strong></td>
+            <td><span class="badge badge-kind">central_bank_meeting</span></td>
+            <td><a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html" target="_blank" rel="noopener">ECB decision</a></td>
+            <td><code>All-day (decision: 2027-12-16 14:15 CET (Europe)</code></td>
+          </tr>
         </tbody>
       </table>
     </div>
@@ -955,6 +955,13 @@
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td><code>2026-12-15</code></td>
+            <td><span class="badge badge-market">macro</span></td>
+            <td><strong>ECB</strong></td>
+            <td><span class="badge badge-change badge-added">added</span></td>
+            <td>Added on <code>2027-12-15</code> (ECB decision)</td>
+          </tr>
           <tr>
             <td><code>2026-12-13</code></td>
             <td><span class="badge badge-market">us</span></td>
@@ -1298,13 +1305,6 @@
             <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
             <td>Updated on <code>2027-02-04</code> [description] (IREN earnings (approx. after 22:00 CET))</td>
           </tr>
-          <tr>
-            <td><code>2026-12-02</code></td>
-            <td><span class="badge badge-market">us</span></td>
-            <td><strong>TTWO</strong></td>
-            <td><span class="badge badge-change badge-details_changed">details_changed</span></td>
-            <td>Updated on <code>2027-02-09</code> [description] (TTWO earnings (approx. after 22:00 CET))</td>
-          </tr>
         </tbody>
       </table>
     </div>
@@ -1476,6 +1476,19 @@
     }
   ],
   "recent_changes": [
+    {
+      "change_type": "added",
+      "details": null,
+      "market": "macro",
+      "new_date": "2027-12-15",
+      "new_summary": "ECB decision",
+      "old_date": null,
+      "old_summary": null,
+      "record_id": "65dd02337e9eb019",
+      "run_date": "2026-12-15",
+      "ticker": "ECB",
+      "uid": "macro-ECB-2027-12-15-central_bank_meeting@earnings-cal"
+    },
     {
       "change_type": "details_changed",
       "details": "description",
@@ -2112,19 +2125,6 @@
       "run_date": "2026-12-03",
       "ticker": "IREN",
       "uid": "us-IREN-2026Q4-earnings@earnings-cal"
-    },
-    {
-      "change_type": "details_changed",
-      "details": "description",
-      "market": "us",
-      "new_date": "2027-02-09",
-      "new_summary": "TTWO earnings (approx. after 22:00 CET)",
-      "old_date": "2027-02-09",
-      "old_summary": "TTWO earnings (approx. after 22:00 CET)",
-      "record_id": "2fee15de7de0d53f",
-      "run_date": "2026-12-02",
-      "ticker": "TTWO",
-      "uid": "us-TTWO-2026Q3-earnings@earnings-cal"
     }
   ],
   "results": [
@@ -2231,7 +2231,7 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-14",
+        "last_success_date": "2026-12-15",
         "max_age_days": 3,
         "min_upcoming_events": 0,
         "stale": false,
@@ -2241,27 +2241,27 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-14",
+        "last_success_date": "2026-12-15",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
-        "upcoming_events": 42
+        "upcoming_events": 41
       },
       "macro": {
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-14",
+        "last_success_date": "2026-12-15",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
-        "upcoming_events": 34
+        "upcoming_events": 35
       },
       "us": {
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-14",
+        "last_success_date": "2026-12-15",
         "max_age_days": 3,
         "min_upcoming_events": 1,
         "stale": false,
@@ -2273,36 +2273,21 @@
         "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-14",
+        "last_success_date": "2026-12-15",
         "max_age_days": 3,
         "stale": false
       },
       "seonet": {
-        "age_days": 7,
+        "age_days": 0,
         "errors": [],
         "healthy": true,
-        "last_success_date": "2026-12-07",
+        "last_success_date": "2026-12-15",
         "max_age_days": 8,
         "stale": false
       }
     }
   },
   "upcoming_events": [
-    {
-      "date": "2026-12-14",
-      "description": "Sklic skupščine delničarjev NLB, d. d., Ljubljana (predlog 2. tranše dividende)\nTime: 11:00\nSource: https://seonet.ljse.si/?doc_id=93272\nLocal Time: 2026-12-14 11:00 CET (Europe/Ljubljana)\nMarket Time: 2026-12-14 11:00 CET (Europe/Ljubljana)",
-      "end_date": null,
-      "is_timed": true,
-      "kind": "agm",
-      "local_time": "11:00 CET",
-      "market": "ljse",
-      "sort_time": "11:00",
-      "source_url": "https://seonet.ljse.si/?doc_id=93272",
-      "summary": "NLBR General Meeting of Shareholders",
-      "ticker": "NLBR",
-      "title": "NLBR General Meeting of Shareholders",
-      "uid": "ljse-NLBR-2026-12-14-agm@earnings-cal"
-    },
     {
       "date": "2026-12-16",
       "description": "ECB Governing Council monetary policy meeting in Frankfurt with macroeconomic projections (Dec 16-17, 2026). Decision Day: 2026-12-17.\nMeeting Dates: 2026-12-16 to 2026-12-17\nDecision Day: 2026-12-17\nSource: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\nDecision Release Time: 2026-12-17 14:15 CET (Europe/Ljubljana) / 2026-12-17 14:15 CET (Europe/Berlin)",
@@ -3532,6 +3517,21 @@
       "ticker": "US_CPI",
       "title": "US CPI",
       "uid": "macro-US_CPI-2027-12-10-inflation_release@earnings-cal"
+    },
+    {
+      "date": "2027-12-15",
+      "description": "ECB Governing Council monetary policy meeting in Frankfurt with macroeconomic projections (Dec 15-16, 2027). Decision Day: 2027-12-16.\nMeeting Dates: 2027-12-15 to 2027-12-16\nDecision Day: 2027-12-16\nSource: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\nDecision Release Time: 2027-12-16 14:15 CET (Europe/Ljubljana) / 2027-12-16 14:15 CET (Europe/Berlin)",
+      "end_date": "2027-12-16",
+      "is_timed": false,
+      "kind": "central_bank_meeting",
+      "local_time": "All-day (decision: 2027-12-16 14:15 CET (Europe)",
+      "market": "macro",
+      "sort_time": "00:00",
+      "source_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "summary": "ECB decision",
+      "ticker": "ECB",
+      "title": "ECB decision",
+      "uid": "macro-ECB-2027-12-15-central_bank_meeting@earnings-cal"
     }
   ]
 }

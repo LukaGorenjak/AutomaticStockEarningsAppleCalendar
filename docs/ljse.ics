@@ -8,24 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VEVENT
-SUMMARY:NLBR General Meeting of Shareholders
-DTSTART;TZID=Europe/Ljubljana:20261214T110000
-DTEND;TZID=Europe/Ljubljana:20261214T120000
-DTSTAMP:20260101T000000Z
-UID:ljse-NLBR-2026-12-14-agm@earnings-cal
-DESCRIPTION:Sklic skupščine delničarjev NLB\, d. d.\, Ljubljana (predlo
- g 2. tranše dividende)\nTime: 11:00\nSource: https://seonet.ljse.si/?doc_
- id=93272\nLocal Time: 2026-12-14 11:00 CET (Europe/Ljubljana)\nMarket Time
- : 2026-12-14 11:00 CET (Europe/Ljubljana)
-TRANSP:TRANSPARENT
-URL:https://seonet.ljse.si/?doc_id=93272
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: NLBR General Meeting of Shareholders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NLBR Ex-Dividend Date (Proposed 2nd Tranche)
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
