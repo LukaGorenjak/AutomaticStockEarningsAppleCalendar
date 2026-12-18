@@ -8,26 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VEVENT
-SUMMARY:ECB decision
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20260101T000000Z
-UID:macro-ECB-2026-12-16-central_bank_meeting@earnings-cal
-DESCRIPTION:ECB Governing Council monetary policy meeting in Frankfurt wit
- h macroeconomic projections (Dec 16-17\, 2026). Decision Day: 2026-12-17.\
- nMeeting Dates: 2026-12-16 to 2026-12-17\nDecision Day: 2026-12-17\nSource
- : https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html\nDeci
- sion Release Time: 2026-12-17 14:15 CET (Europe/Ljubljana) / 2026-12-17 14
- :15 CET (Europe/Berlin)
-TRANSP:TRANSPARENT
-URL:https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: ECB decision
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Euro area flash HICP
 DTSTART;TZID=Europe/Ljubljana:20270106T110000
 DTEND;TZID=Europe/Ljubljana:20270106T120000
