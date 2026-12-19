@@ -8,24 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VEVENT
-SUMMARY:NLBR Ex-Dividend Date (Proposed 2nd Tranche)
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-DTSTAMP:20260101T000000Z
-UID:ljse-NLBR-2026-12-18-ex_dividend@earnings-cal
-DESCRIPTION:Prvi trgovalni dan brez upravičenja do dividende (Ljubljanska
-  borza)\nDividend Amount: 6.92 EUR per share\nSource: https://seonet.ljse.
- si/?doc_id=93272\nTiming: Unknown (all-day\; market date: 2026-12-18\, mar
- ket timezone: Europe/Ljubljana)
-TRANSP:TRANSPARENT
-URL:https://seonet.ljse.si/?doc_id=93272
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: NLBR Ex-Dividend Date (Proposed 2nd Tranche)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NLBR Dividend Record Date (Proposed 2nd Tranche)
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
