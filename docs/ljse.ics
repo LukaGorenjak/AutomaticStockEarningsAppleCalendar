@@ -8,24 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:Europe/Ljubljana
 BEGIN:VEVENT
-SUMMARY:NLBR Dividend Payment (Proposed 2nd Tranche)
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-DTSTAMP:20260101T000000Z
-UID:ljse-NLBR-2026-12-22-dividend_payment@earnings-cal
-DESCRIPTION:Datum začetka izplačil druge tranše dividende NLB\, d. d.\n
- Dividend Amount: 6.92 EUR per share\nSource: https://seonet.ljse.si/?doc_i
- d=93272\nTiming: Unknown (all-day\; market date: 2026-12-22\, market timez
- one: Europe/Ljubljana)
-TRANSP:TRANSPARENT
-URL:https://seonet.ljse.si/?doc_id=93272
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: NLBR Dividend Payment (Proposed 2nd Tranche)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LKPG earnings
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
